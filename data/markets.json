@@ -26,8 +26,8 @@
  {
   "key": "GC=F",
   "label": "Gold / Oro",
-  "price": 3627.4,
-  "change": -0.008
+  "price": 3625.9,
+  "change": -0.05
  },
  {
   "key": "CL=F",
@@ -44,8 +44,8 @@
  {
   "key": "MXN=X",
   "label": "USD/MXN",
-  "price": 19.658,
-  "change": -0.0407
+  "price": 19.6614,
+  "change": -0.0234
  },
  {
   "key": "^TNX",
@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 59675,
-  "change": 0.13001008405345632
+  "price": 59576,
+  "change": -0.1513821035175159
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1664.12,
-  "change": -0.0420529112593283
+  "price": 1660.89,
+  "change": -0.29826469134459926
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 72.69,
-  "change": 0.3193333544617085
+  "price": 72.58,
+  "change": -0.10761988061608384
  }
 ]

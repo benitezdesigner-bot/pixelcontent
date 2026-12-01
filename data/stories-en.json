@@ -1,5 +1,21 @@
 [
  {
+  "id": "0a81bf0ee6f0",
+  "lang": "en",
+  "cat": "economy",
+  "source": "The New York Times",
+  "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+  "excerpt": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+  "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+  "image": "https://static01.nyt.com/images/2019/12/16/obituaries/00buffett-toppix/00buffett-toppix-superJumbo.jpg",
+  "date": "2026-12-01T23:38:42.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-01T23:36:14.215Z",
+  "coverage": 7,
+  "score": 28.49,
+  "cluster": "0a81bf0ee6f0"
+ },
+ {
   "id": "4d2abafa8912",
   "lang": "en",
   "cat": "markets",
@@ -12,8 +28,24 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 7,
-  "score": 28.49,
-  "cluster": "4d2abafa8912"
+  "score": 28.47,
+  "cluster": "0a81bf0ee6f0"
+ },
+ {
+  "id": "c1ca1dfaab26",
+  "lang": "en",
+  "cat": "world",
+  "source": "The New York Times",
+  "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+  "excerpt": "A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.",
+  "link": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+  "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-mauritania-boat-bmjq/01int-mauritania-boat-bmjq-mediumSquareAt3X.jpg",
+  "date": "2026-12-01T23:32:43.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-01T23:40:01.255Z",
+  "coverage": 2,
+  "score": 11.96,
+  "cluster": "c1ca1dfaab26"
  },
  {
   "id": "8430c7c325f6",
@@ -28,7 +60,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.97,
+  "score": 8.95,
   "cluster": "8430c7c325f6"
  },
  {
@@ -44,8 +76,24 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 8.97,
+  "score": 8.95,
   "cluster": "95e81670f0c3"
+ },
+ {
+  "id": "337d739ecd00",
+  "lang": "en",
+  "cat": "politics",
+  "source": "The Guardian",
+  "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
+  "excerpt": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules Sign up for the…",
+  "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+  "image": "https://i.guim.co.uk/img/media/774a91fed52aa1de851222329de0bcf965f37052/1198_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3b29f772f3c8c7b2234dc5fe7ef303e0",
+  "date": "2026-12-01T23:30:37.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-01T22:28:45.435Z",
+  "coverage": 3,
+  "score": 16.45,
+  "cluster": "8bc310579ddf"
  },
  {
   "id": "68ef0bb0ef28",
@@ -60,7 +108,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 2,
-  "score": 11.95,
+  "score": 11.93,
   "cluster": "68ef0bb0ef28"
  },
  {
@@ -76,7 +124,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 10.45,
+  "score": 10.43,
   "cluster": "8786f660e660"
  },
  {
@@ -92,7 +140,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 3,
-  "score": 16.44,
+  "score": 16.42,
   "cluster": "58ae115bcd69"
  },
  {
@@ -108,24 +156,8 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 2,
-  "score": -0.06,
+  "score": -0.08,
   "cluster": "adf10fd54cb9"
- },
- {
-  "id": "0a81bf0ee6f0",
-  "lang": "en",
-  "cat": "economy",
-  "source": "The New York Times",
-  "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-  "excerpt": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-  "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-  "image": "https://static01.nyt.com/images/2019/12/16/obituaries/00buffett-toppix/00buffett-toppix-superJumbo.jpg",
-  "date": "2026-12-01T23:24:43.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-01T23:36:14.215Z",
-  "coverage": 7,
-  "score": 28.44,
-  "cluster": "4d2abafa8912"
  },
  {
   "id": "39f2291ac9ca",
@@ -140,7 +172,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 8.94,
+  "score": 8.91,
   "cluster": "39f2291ac9ca"
  },
  {
@@ -156,8 +188,8 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 7,
-  "score": 28.43,
-  "cluster": "4d2abafa8912"
+  "score": 28.41,
+  "cluster": "0a81bf0ee6f0"
  },
  {
   "id": "e5663874d7a5",
@@ -172,8 +204,8 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 7,
-  "score": 28.43,
-  "cluster": "4d2abafa8912"
+  "score": 28.41,
+  "cluster": "0a81bf0ee6f0"
  },
  {
   "id": "3a9ecf50fb9f",
@@ -188,24 +220,8 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 20.93,
+  "score": 20.91,
   "cluster": "7677c5f0e38a"
- },
- {
-  "id": "337d739ecd00",
-  "lang": "en",
-  "cat": "politics",
-  "source": "The Guardian",
-  "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
-  "excerpt": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules Sign up for the…",
-  "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-  "image": "https://i.guim.co.uk/img/media/774a91fed52aa1de851222329de0bcf965f37052/1198_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3b29f772f3c8c7b2234dc5fe7ef303e0",
-  "date": "2026-12-01T23:19:51.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-01T22:28:45.435Z",
-  "coverage": 3,
-  "score": 16.41,
-  "cluster": "8bc310579ddf"
  },
  {
   "id": "34ebcb1525bb",
@@ -220,7 +236,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 10.4,
+  "score": 10.38,
   "cluster": "34ebcb1525bb"
  },
  {
@@ -236,24 +252,24 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 7,
-  "score": 28.4,
-  "cluster": "4d2abafa8912"
+  "score": 28.37,
+  "cluster": "0a81bf0ee6f0"
  },
  {
   "id": "f47e0c846a8a",
   "lang": "en",
   "cat": "world",
   "source": "Al Jazeera",
-  "title": "Warren Buffett, legendary US businessman, passes away at age 96",
-  "excerpt": "Legendary American investor beat the market for decades with his slow-and-steady philosophy.",
+  "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+  "excerpt": "The legendary businessman beat the market for decades with his slow-and-steady philosophy.",
   "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/AP25179737754453-1767247985_8b4a02-1767668259.jpg?resize=1200%2C630&quality=80",
   "date": "2026-12-01T23:17:07.000Z",
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 7,
-  "score": 28.39,
-  "cluster": "4d2abafa8912"
+  "score": 28.37,
+  "cluster": "0a81bf0ee6f0"
  },
  {
   "id": "382ce5a35f14",
@@ -268,7 +284,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 10.39,
+  "score": 10.37,
   "cluster": "382ce5a35f14"
  },
  {
@@ -284,7 +300,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 3,
-  "score": 16.39,
+  "score": 16.37,
   "cluster": "82da5040818b"
  },
  {
@@ -300,7 +316,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 19.39,
+  "score": 19.37,
   "cluster": "bf9e968866a4"
  },
  {
@@ -316,7 +332,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.89,
+  "score": 8.87,
   "cluster": "be34b0c773d7"
  },
  {
@@ -332,8 +348,8 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 7,
-  "score": 28.39,
-  "cluster": "4d2abafa8912"
+  "score": 28.37,
+  "cluster": "0a81bf0ee6f0"
  },
  {
   "id": "0e9df35dd8b9",
@@ -348,7 +364,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 3,
-  "score": 14.87,
+  "score": 14.85,
   "cluster": "0e9df35dd8b9"
  },
  {
@@ -364,7 +380,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 3,
-  "score": 14.83,
+  "score": 14.8,
   "cluster": "0e9df35dd8b9"
  },
  {
@@ -380,7 +396,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.82,
+  "score": 7.8,
   "cluster": "0d817bc2e20e"
  },
  {
@@ -396,7 +412,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 3,
-  "score": 14.82,
+  "score": 14.8,
   "cluster": "0e9df35dd8b9"
  },
  {
@@ -412,7 +428,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.82,
+  "score": 8.8,
   "cluster": "29c0fa942581"
  },
  {
@@ -428,7 +444,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 10.31,
+  "score": 10.29,
   "cluster": "1b3e341dc31a"
  },
  {
@@ -444,7 +460,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 10.31,
+  "score": 10.29,
   "cluster": "072d07994b68"
  },
  {
@@ -460,7 +476,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.8,
+  "score": 8.78,
   "cluster": "672a9695715f"
  },
  {
@@ -476,7 +492,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 8.8,
+  "score": 8.78,
   "cluster": "c7e7721f15f4"
  },
  {
@@ -492,7 +508,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 14.8,
+  "score": 14.78,
   "cluster": "6a44f7b231b4"
  },
  {
@@ -508,7 +524,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 10.3,
+  "score": 10.28,
   "cluster": "56528a31e577"
  },
  {
@@ -524,7 +540,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 2,
-  "score": -0.2,
+  "score": -0.22,
   "cluster": "d16a72f87448"
  },
  {
@@ -540,7 +556,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 10.3,
+  "score": 10.28,
   "cluster": "4f8f31fc18b1"
  },
  {
@@ -556,7 +572,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 10.29,
+  "score": 10.27,
   "cluster": "15fccb5b1565"
  },
  {
@@ -572,7 +588,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.79,
+  "score": 8.77,
   "cluster": "58ed6807b28e"
  },
  {
@@ -588,7 +604,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 4,
-  "score": 19.29,
+  "score": 19.26,
   "cluster": "8bc310579ddf"
  },
  {
@@ -604,7 +620,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 11.77,
+  "score": 11.75,
   "cluster": "848fb65ad7a6"
  },
  {
@@ -620,7 +636,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 8.77,
+  "score": 8.75,
   "cluster": "491ca3d98494"
  },
  {
@@ -636,7 +652,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 2,
-  "score": 13.27,
+  "score": 13.25,
   "cluster": "91808a9b191a"
  },
  {
@@ -652,7 +668,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 10.26,
+  "score": 10.24,
   "cluster": "57e2c86606a5"
  },
  {
@@ -668,7 +684,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 3,
-  "score": 14.75,
+  "score": 14.73,
   "cluster": "28866ec82632"
  },
  {
@@ -684,7 +700,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.74,
+  "score": 8.72,
   "cluster": "2c21076f3cce"
  },
  {
@@ -699,7 +715,7 @@
   "date": "2026-12-01T22:48:37.000Z",
   "firstSeen": "2026-11-22T15:37:45.297Z",
   "coverage": 1,
-  "score": 10.24,
+  "score": 10.21,
   "noDate": false,
   "cluster": "b431ea497743"
  },
@@ -716,7 +732,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 4,
-  "score": 17.73,
+  "score": 17.71,
   "cluster": "6a44f7b231b4"
  },
  {
@@ -732,7 +748,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 10.19,
+  "score": 10.17,
   "cluster": "1364e4f155e3"
  },
  {
@@ -748,7 +764,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 10.68,
+  "score": 10.66,
   "cluster": "f885a1a81082"
  },
  {
@@ -764,7 +780,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": -1.83,
+  "score": -1.85,
   "cluster": "ac27931bb216"
  },
  {
@@ -780,7 +796,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 2,
-  "score": 13.17,
+  "score": 13.15,
   "cluster": "4132749ceb5a"
  },
  {
@@ -796,7 +812,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 11.67,
+  "score": 11.64,
   "cluster": "386ee25aa5c7"
  },
  {
@@ -812,7 +828,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.66,
+  "score": 8.64,
   "cluster": "a3db2a5d38e4"
  },
  {
@@ -828,7 +844,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 11.65,
+  "score": 11.63,
   "cluster": "2d0e9a39bc7d"
  },
  {
@@ -844,7 +860,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 2,
-  "score": 11.65,
+  "score": 11.62,
   "cluster": "5782d490ac34"
  },
  {
@@ -860,7 +876,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 8.64,
+  "score": 8.62,
   "cluster": "c7086ff2bcc2"
  },
  {
@@ -876,7 +892,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 8.64,
+  "score": 8.61,
   "cluster": "a720df1f8300"
  },
  {
@@ -892,7 +908,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 8.63,
+  "score": 8.61,
   "cluster": "4ababc683263"
  },
  {
@@ -908,7 +924,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": 8.63,
+  "score": 8.61,
   "cluster": "9d0d56593a4d"
  },
  {
@@ -924,7 +940,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 1,
-  "score": -3.37,
+  "score": -3.39,
   "cluster": "491ba5b6f75f"
  },
  {
@@ -940,7 +956,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.215Z",
   "coverage": 3,
-  "score": 14.62,
+  "score": 14.6,
   "cluster": "622b48d6bf8c"
  },
  {
@@ -956,7 +972,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 11.61,
+  "score": 11.59,
   "cluster": "eca0f22d79eb"
  },
  {
@@ -972,7 +988,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 10.1,
+  "score": 10.08,
   "cluster": "280883256c90"
  },
  {
@@ -988,7 +1004,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": -0.4,
+  "score": -0.43,
   "cluster": "ebc20cd76bdf"
  },
  {
@@ -1004,7 +1020,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.59,
+  "score": 8.57,
   "cluster": "d544af1e8518"
  },
  {
@@ -1020,7 +1036,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 14.59,
+  "score": 14.57,
   "cluster": "d87948e7d706"
  },
  {
@@ -1036,7 +1052,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 2,
-  "score": 13.09,
+  "score": 13.06,
   "cluster": "6a44f7b231b4"
  },
  {
@@ -1052,7 +1068,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 11.57,
+  "score": 11.55,
   "cluster": "66a1004c2d1a"
  },
  {
@@ -1068,7 +1084,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.57,
+  "score": 8.55,
   "cluster": "22246d3745f5"
  },
  {
@@ -1084,7 +1100,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.57,
+  "score": 8.55,
   "cluster": "d7edd9f03723"
  },
  {
@@ -1100,7 +1116,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 10.07,
+  "score": 10.05,
   "cluster": "3e877a990392"
  },
  {
@@ -1116,7 +1132,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.57,
+  "score": 8.55,
   "cluster": "58f48b43ca76"
  },
  {
@@ -1132,7 +1148,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.56,
+  "score": 8.54,
   "cluster": "8ea9910aae1d"
  },
  {
@@ -1148,7 +1164,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.55,
+  "score": 8.53,
   "cluster": "993bffdf21a0"
  },
  {
@@ -1164,7 +1180,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 13.05,
+  "score": 13.03,
   "cluster": "ec929b597656"
  },
  {
@@ -1180,7 +1196,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T23:36:14.216Z",
   "coverage": 1,
-  "score": 10.04,
+  "score": 10.02,
   "cluster": "bd6ddbf7d8e0"
  },
  {
@@ -1196,7 +1212,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 17.54,
+  "score": 17.52,
   "cluster": "1abeda95f418"
  },
  {
@@ -1212,7 +1228,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.53,
+  "score": 8.51,
   "cluster": "5b66ed031775"
  },
  {
@@ -1228,7 +1244,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.53,
+  "score": 8.51,
   "cluster": "b3782fef2925"
  },
  {
@@ -1244,7 +1260,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.51,
+  "score": 11.49,
   "cluster": "6b0e4bd39d10"
  },
  {
@@ -1260,7 +1276,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 11.5,
+  "score": 11.48,
   "cluster": "caff86f997b8"
  },
  {
@@ -1276,7 +1292,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.5,
+  "score": 8.48,
   "cluster": "c84966898fff"
  },
  {
@@ -1292,7 +1308,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.5,
+  "score": 8.47,
   "cluster": "1f26fe66f083"
  },
  {
@@ -1308,7 +1324,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 17.5,
+  "score": 17.47,
   "cluster": "28866ec82632"
  },
  {
@@ -1324,7 +1340,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.49,
+  "score": 8.47,
   "cluster": "181898dee283"
  },
  {
@@ -1340,7 +1356,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.48,
+  "score": 11.46,
   "cluster": "c0e0f43566fe"
  },
  {
@@ -1356,7 +1372,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 5,
-  "score": 23.48,
+  "score": 23.46,
   "cluster": "7677c5f0e38a"
  },
  {
@@ -1372,7 +1388,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.47,
+  "score": 8.44,
   "cluster": "0443e709dae1"
  },
  {
@@ -1388,7 +1404,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.47,
+  "score": 8.44,
   "cluster": "20f943b1e56e"
  },
  {
@@ -1404,7 +1420,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": -0.53,
+  "score": -0.56,
   "cluster": "a920594f6053"
  },
  {
@@ -1420,7 +1436,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.47,
+  "score": 8.44,
   "cluster": "c49db163b633"
  },
  {
@@ -1436,7 +1452,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 14.45,
+  "score": 14.43,
   "cluster": "4132749ceb5a"
  },
  {
@@ -1452,7 +1468,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.45,
+  "score": 11.43,
   "cluster": "cb39e8a3d15b"
  },
  {
@@ -1468,7 +1484,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.44,
+  "score": 8.42,
   "cluster": "40797ad2ccf8"
  },
  {
@@ -1484,7 +1500,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.44,
+  "score": 8.42,
   "cluster": "8d908fb53f43"
  },
  {
@@ -1500,7 +1516,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.43,
+  "score": 8.41,
   "cluster": "b2940dc7d965"
  },
  {
@@ -1516,7 +1532,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.42,
+  "score": 8.4,
   "cluster": "d4153264627e"
  },
  {
@@ -1532,7 +1548,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.42,
+  "score": 8.4,
   "cluster": "1eb70acd99b4"
  },
  {
@@ -1548,7 +1564,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.39,
+  "score": 11.37,
   "cluster": "5782d490ac34"
  },
  {
@@ -1564,7 +1580,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": -0.61,
+  "score": -0.63,
   "cluster": "adf10fd54cb9"
  },
  {
@@ -1580,7 +1596,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 18.89,
+  "score": 18.87,
   "cluster": "a9c23dd0a010"
  },
  {
@@ -1596,7 +1612,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 17.38,
+  "score": 17.36,
   "cluster": "1c731f5b0621"
  },
  {
@@ -1612,7 +1628,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 9.88,
+  "score": 9.86,
   "cluster": "316a09997a25"
  },
  {
@@ -1627,8 +1643,8 @@
   "date": "2026-12-01T21:36:08.000Z",
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
-  "coverage": 3,
-  "score": 18.83,
+  "coverage": 2,
+  "score": 15.81,
   "cluster": "48b61342ef8b"
  },
  {
@@ -1644,7 +1660,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.83,
+  "score": 9.81,
   "cluster": "63ab5b6fe143"
  },
  {
@@ -1660,7 +1676,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.32,
+  "score": 8.3,
   "cluster": "894d58df3532"
  },
  {
@@ -1676,7 +1692,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -3.68,
+  "score": -3.7,
   "cluster": "91ffe277c629"
  },
  {
@@ -1692,7 +1708,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 14.31,
+  "score": 14.28,
   "cluster": "4bf7fccf283b"
  },
  {
@@ -1708,7 +1724,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.3,
+  "score": 8.28,
   "cluster": "19860a1eaf8d"
  },
  {
@@ -1724,7 +1740,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 15.8,
+  "score": 15.78,
   "cluster": "8bc310579ddf"
  },
  {
@@ -1740,7 +1756,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.3,
+  "score": 8.28,
   "cluster": "e0a8185498f0"
  },
  {
@@ -1756,7 +1772,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -3.72,
+  "score": -3.74,
   "cluster": "b97933b0a555"
  },
  {
@@ -1772,7 +1788,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.77,
+  "score": 9.75,
   "cluster": "803d377ad47d"
  },
  {
@@ -1788,7 +1804,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.25,
+  "score": 8.23,
   "cluster": "49ff27b28095"
  },
  {
@@ -1804,7 +1820,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 14.25,
+  "score": 14.23,
   "cluster": "8bc310579ddf"
  },
  {
@@ -1820,7 +1836,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 9.74,
+  "score": 9.72,
   "cluster": "8f1a7fe61d95"
  },
  {
@@ -1836,7 +1852,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.23,
+  "score": 8.21,
   "cluster": "32a6f9ebd298"
  },
  {
@@ -1852,7 +1868,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 12.73,
+  "score": 12.71,
   "cluster": "9309965f4177"
  },
  {
@@ -1868,7 +1884,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.23,
+  "score": 8.21,
   "cluster": "2db6b5bce714"
  },
  {
@@ -1884,7 +1900,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.22,
+  "score": 8.2,
   "cluster": "228fcc9649fb"
  },
  {
@@ -1900,7 +1916,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.21,
+  "score": 11.19,
   "cluster": "9bef602ffd4d"
  },
  {
@@ -1916,7 +1932,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.21,
+  "score": 11.19,
   "cluster": "d87948e7d706"
  },
  {
@@ -1932,7 +1948,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 11.21,
+  "score": 11.19,
   "cluster": "2f1a5e09c034"
  },
  {
@@ -1948,7 +1964,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 6,
-  "score": 24.7,
+  "score": 24.68,
   "cluster": "8bc310579ddf"
  },
  {
@@ -1964,7 +1980,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 5,
-  "score": 23.19,
+  "score": 23.17,
   "cluster": "7677c5f0e38a"
  },
  {
@@ -1980,7 +1996,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 11.19,
+  "score": 11.17,
   "cluster": "eabe023e19c1"
  },
  {
@@ -1996,7 +2012,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 20.18,
+  "score": 20.16,
   "cluster": "7677c5f0e38a"
  },
  {
@@ -2012,7 +2028,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.17,
+  "score": 8.15,
   "cluster": "5e53e110c596"
  },
  {
@@ -2028,7 +2044,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.67,
+  "score": 9.65,
   "cluster": "56f9f8d894b4"
  },
  {
@@ -2044,7 +2060,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.16,
+  "score": 8.14,
   "cluster": "cc02e52eeb6b"
  },
  {
@@ -2060,7 +2076,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 5,
-  "score": 20.15,
+  "score": 20.13,
   "cluster": "1c731f5b0621"
  },
  {
@@ -2076,7 +2092,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 14.15,
+  "score": 14.13,
   "cluster": "6a44f7b231b4"
  },
  {
@@ -2092,7 +2108,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 17.15,
+  "score": 17.13,
   "cluster": "1c731f5b0621"
  },
  {
@@ -2108,7 +2124,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 17.15,
+  "score": 17.12,
   "cluster": "a9c23dd0a010"
  },
  {
@@ -2124,7 +2140,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.14,
+  "score": 8.12,
   "cluster": "a8dc8c09795f"
  },
  {
@@ -2140,7 +2156,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 12.64,
+  "score": 12.62,
   "cluster": "79bb579bf9db"
  },
  {
@@ -2156,7 +2172,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.63,
+  "score": 9.61,
   "cluster": "2769190c2d1f"
  },
  {
@@ -2172,7 +2188,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 6,
-  "score": 26.12,
+  "score": 26.1,
   "cluster": "7677c5f0e38a"
  },
  {
@@ -2188,7 +2204,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.12,
+  "score": 8.1,
   "cluster": "2e0ae6efa865"
  },
  {
@@ -2204,7 +2220,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 17.11,
+  "score": 17.09,
   "cluster": "1c731f5b0621"
  },
  {
@@ -2220,7 +2236,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.6,
+  "score": 9.58,
   "cluster": "4f55c09ee36c"
  },
  {
@@ -2236,7 +2252,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.6,
+  "score": 9.58,
   "cluster": "1fbc400da5c5"
  },
  {
@@ -2252,7 +2268,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 9.6,
+  "score": 9.58,
   "cluster": "5799050f4a41"
  },
  {
@@ -2268,7 +2284,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.09,
+  "score": 8.07,
   "cluster": "326a9df57ace"
  },
  {
@@ -2284,7 +2300,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.08,
+  "score": 8.06,
   "cluster": "086ac6cd27a8"
  },
  {
@@ -2300,7 +2316,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.07,
+  "score": 8.05,
   "cluster": "6f249f9af8d8"
  },
  {
@@ -2316,7 +2332,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.06,
+  "score": 8.04,
   "cluster": "9c29e7d5f335"
  },
  {
@@ -2332,7 +2348,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 9.55,
+  "score": 9.53,
   "cluster": "9504de5d2f51"
  },
  {
@@ -2348,7 +2364,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 14.04,
+  "score": 14.02,
   "cluster": "f3352da593e7"
  },
  {
@@ -2364,7 +2380,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 17,
+  "score": 16.98,
   "cluster": "1abeda95f418"
  },
  {
@@ -2380,7 +2396,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 10.96,
+  "score": 10.94,
   "cluster": "7ca37dee7418"
  },
  {
@@ -2396,7 +2412,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.43,
+  "score": 9.41,
   "cluster": "bd312cec1c97"
  },
  {
@@ -2412,7 +2428,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 16.92,
+  "score": 16.9,
   "cluster": "3ce6036da756"
  },
  {
@@ -2428,7 +2444,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.91,
+  "score": 10.89,
   "cluster": "3d9f12078f4a"
  },
  {
@@ -2444,7 +2460,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.91,
+  "score": 7.89,
   "cluster": "3ecf59291dc8"
  },
  {
@@ -2460,7 +2476,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.9,
+  "score": 7.88,
   "cluster": "4da2a88a7816"
  },
  {
@@ -2476,7 +2492,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 13.89,
+  "score": 13.87,
   "cluster": "009531a027bb"
  },
  {
@@ -2492,7 +2508,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.39,
+  "score": 9.37,
   "cluster": "99ad641cce85"
  },
  {
@@ -2508,7 +2524,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": -1.14,
+  "score": -1.16,
   "cluster": "fb6e47976a17"
  },
  {
@@ -2524,7 +2540,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 18.35,
+  "score": 18.33,
   "cluster": "8bc310579ddf"
  },
  {
@@ -2540,7 +2556,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.82,
+  "score": 7.79,
   "cluster": "387fb4db4aa9"
  },
  {
@@ -2556,7 +2572,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.8,
+  "score": 10.78,
   "cluster": "5e6238611492"
  },
  {
@@ -2572,7 +2588,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -4.2,
+  "score": -4.22,
   "cluster": "331832a0aae0"
  },
  {
@@ -2588,7 +2604,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.3,
+  "score": 9.28,
   "cluster": "8f7f086d77c6"
  },
  {
@@ -2604,7 +2620,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 10.78,
+  "score": 10.76,
   "cluster": "3b7474ec3db0"
  },
  {
@@ -2620,7 +2636,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.77,
+  "score": 7.75,
   "cluster": "5fe5b5d7f527"
  },
  {
@@ -2636,7 +2652,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.76,
+  "score": 7.74,
   "cluster": "a258e9a4de59"
  },
  {
@@ -2652,7 +2668,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.76,
+  "score": 7.74,
   "cluster": "bcb40e6bc788"
  },
  {
@@ -2668,7 +2684,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.76,
+  "score": 10.74,
   "cluster": "b472ab2bfabe"
  },
  {
@@ -2684,7 +2700,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.26,
+  "score": 9.23,
   "cluster": "82e81a99ad3d"
  },
  {
@@ -2700,7 +2716,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.75,
+  "score": 7.73,
   "cluster": "3abed43854ac"
  },
  {
@@ -2716,7 +2732,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.74,
+  "score": 6.72,
   "cluster": "2bc7e0b9358c"
  },
  {
@@ -2732,7 +2748,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.72,
+  "score": 7.7,
   "cluster": "f40c5df12b40"
  },
  {
@@ -2748,7 +2764,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.21,
+  "score": 9.19,
   "cluster": "2592e8fc6d4b"
  },
  {
@@ -2764,7 +2780,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.69,
+  "score": 7.67,
   "cluster": "375fe332b014"
  },
  {
@@ -2780,7 +2796,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -4.31,
+  "score": -4.34,
   "cluster": "589b2dbfba8b"
  },
  {
@@ -2796,7 +2812,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 9.18,
+  "score": 9.16,
   "cluster": "7a2f9916c380"
  },
  {
@@ -2811,8 +2827,8 @@
   "date": "2026-12-01T19:38:42.000Z",
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
-  "coverage": 3,
-  "score": 15.18,
+  "coverage": 2,
+  "score": 12.16,
   "cluster": "48b61342ef8b"
  },
  {
@@ -2828,7 +2844,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.68,
+  "score": 7.66,
   "cluster": "523b66eaa152"
  },
  {
@@ -2844,7 +2860,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.17,
+  "score": 9.15,
   "cluster": "b9ee4cf7fc97"
  },
  {
@@ -2860,7 +2876,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.67,
+  "score": 13.64,
   "cluster": "6299044e3caa"
  },
  {
@@ -2876,7 +2892,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.63,
+  "score": 10.61,
   "cluster": "c49735b23bf9"
  },
  {
@@ -2892,7 +2908,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 19.62,
+  "score": 19.6,
   "cluster": "c9df8a168f0f"
  },
  {
@@ -2908,7 +2924,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 4.61,
+  "score": 4.59,
   "cluster": "009531a027bb"
  },
  {
@@ -2924,7 +2940,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.6,
+  "score": 10.58,
   "cluster": "b472ab2bfabe"
  },
  {
@@ -2940,7 +2956,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.6,
+  "score": 7.58,
   "cluster": "9e968f6b77b4"
  },
  {
@@ -2956,7 +2972,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.6,
+  "score": 13.58,
   "cluster": "c46d7a54a351"
  },
  {
@@ -2972,7 +2988,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.58,
+  "score": 13.56,
   "cluster": "f560013f3a95"
  },
  {
@@ -2988,7 +3004,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.56,
+  "score": 7.54,
   "cluster": "98126a1d45fe"
  },
  {
@@ -3004,7 +3020,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.56,
+  "score": 7.54,
   "cluster": "181ebe261a02"
  },
  {
@@ -3020,7 +3036,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.53,
+  "score": 10.51,
   "cluster": "1bc087f68136"
  },
  {
@@ -3036,7 +3052,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.53,
+  "score": 6.51,
   "cluster": "eb326618cb06"
  },
  {
@@ -3052,7 +3068,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 5,
-  "score": 19.52,
+  "score": 19.49,
   "cluster": "1c731f5b0621"
  },
  {
@@ -3068,7 +3084,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.51,
+  "score": 10.49,
   "cluster": "f8df524df83c"
  },
  {
@@ -3084,7 +3100,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 16.51,
+  "score": 16.49,
   "cluster": "a920594f6053"
  },
  {
@@ -3100,7 +3116,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 16.49,
+  "score": 16.47,
   "cluster": "8904209db8f9"
  },
  {
@@ -3116,7 +3132,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.97,
+  "score": 8.95,
   "cluster": "82406d36635b"
  },
  {
@@ -3132,7 +3148,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 16.47,
+  "score": 16.45,
   "cluster": "a920594f6053"
  },
  {
@@ -3148,7 +3164,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 16.47,
+  "score": 16.44,
   "cluster": "a920594f6053"
  },
  {
@@ -3164,7 +3180,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.47,
+  "score": 7.44,
   "cluster": "2337ba9b8827"
  },
  {
@@ -3180,7 +3196,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.47,
+  "score": 13.44,
   "cluster": "d865eafadbbc"
  },
  {
@@ -3196,7 +3212,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 16.47,
+  "score": 16.44,
   "cluster": "43394a4ccc11"
  },
  {
@@ -3212,7 +3228,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 5,
-  "score": 19.47,
+  "score": 19.44,
   "cluster": "a920594f6053"
  },
  {
@@ -3228,7 +3244,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 10.46,
+  "score": 10.44,
   "cluster": "014c31aa9562"
  },
  {
@@ -3244,7 +3260,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 13.45,
+  "score": 13.42,
   "cluster": "002e2751c575"
  },
  {
@@ -3260,7 +3276,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.44,
+  "score": 7.42,
   "cluster": "1ed8c6f436f8"
  },
  {
@@ -3276,7 +3292,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.44,
+  "score": 7.42,
   "cluster": "a025326913d4"
  },
  {
@@ -3292,7 +3308,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.43,
+  "score": 10.41,
   "cluster": "dfe100ec5141"
  },
  {
@@ -3308,7 +3324,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.42,
+  "score": 7.4,
   "cluster": "f3d7cbcf69a8"
  },
  {
@@ -3324,7 +3340,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.4,
+  "score": 7.38,
   "cluster": "d27bd5910349"
  },
  {
@@ -3340,7 +3356,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.39,
+  "score": 7.37,
   "cluster": "ffd632624065"
  },
  {
@@ -3356,7 +3372,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.39,
+  "score": 10.37,
   "cluster": "eabe023e19c1"
  },
  {
@@ -3372,7 +3388,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": -1.62,
+  "score": -1.64,
   "cluster": "fb6e47976a17"
  },
  {
@@ -3388,7 +3404,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -4.62,
+  "score": -4.64,
   "cluster": "05a44ac8000a"
  },
  {
@@ -3404,7 +3420,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 10.36,
+  "score": 10.34,
   "cluster": "7677c5f0e38a"
  },
  {
@@ -3420,7 +3436,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.84,
+  "score": 8.82,
   "cluster": "cde50eba6a4b"
  },
  {
@@ -3436,7 +3452,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 13.34,
+  "score": 13.31,
   "cluster": "f503cd643d3e"
  },
  {
@@ -3452,7 +3468,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.33,
+  "score": 13.31,
   "cluster": "8bc310579ddf"
  },
  {
@@ -3468,7 +3484,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.31,
+  "score": 7.28,
   "cluster": "b6fcf942661f"
  },
  {
@@ -3484,7 +3500,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -4.7,
+  "score": -4.72,
   "cluster": "2969bc4843fc"
  },
  {
@@ -3500,7 +3516,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.25,
+  "score": 10.23,
   "cluster": "30c37a821eab"
  },
  {
@@ -3516,7 +3532,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.72,
+  "score": 11.7,
   "cluster": "8904209db8f9"
  },
  {
@@ -3532,7 +3548,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.21,
+  "score": 7.19,
   "cluster": "27550230cd83"
  },
  {
@@ -3548,7 +3564,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 6,
-  "score": 22.2,
+  "score": 22.18,
   "cluster": "28866ec82632"
  },
  {
@@ -3564,7 +3580,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.19,
+  "score": 10.17,
   "cluster": "f8df524df83c"
  },
  {
@@ -3580,7 +3596,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.67,
+  "score": 11.65,
   "cluster": "4524199e5939"
  },
  {
@@ -3596,7 +3612,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 10.17,
+  "score": 10.15,
   "cluster": "98dd635d9735"
  },
  {
@@ -3612,7 +3628,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 19.17,
+  "score": 19.15,
   "cluster": "a9c23dd0a010"
  },
  {
@@ -3628,7 +3644,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 10.17,
+  "score": 10.15,
   "cluster": "17481b82de2b"
  },
  {
@@ -3644,7 +3660,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.65,
+  "score": 8.63,
   "cluster": "ba67145f2ac6"
  },
  {
@@ -3660,7 +3676,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.15,
+  "score": 10.12,
   "cluster": "98dd635d9735"
  },
  {
@@ -3676,7 +3692,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.14,
+  "score": 13.12,
   "cluster": "a40c35acc01a"
  },
  {
@@ -3692,7 +3708,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.63,
+  "score": 11.61,
   "cluster": "d16a72f87448"
  },
  {
@@ -3708,7 +3724,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.13,
+  "score": 10.11,
   "cluster": "a40c35acc01a"
  },
  {
@@ -3724,7 +3740,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.13,
+  "score": 7.1,
   "cluster": "4ec5a15988a5"
  },
  {
@@ -3740,7 +3756,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.11,
+  "score": 7.09,
   "cluster": "c3e816c51914"
  },
  {
@@ -3756,7 +3772,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.6,
+  "score": 8.58,
   "cluster": "5c9d3212256e"
  },
  {
@@ -3772,7 +3788,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.08,
+  "score": 10.06,
   "cluster": "3cb83f7d18ae"
  },
  {
@@ -3788,7 +3804,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.08,
+  "score": 7.06,
   "cluster": "f304db38627e"
  },
  {
@@ -3804,7 +3820,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 13.06,
+  "score": 13.04,
   "cluster": "30c37a821eab"
  },
  {
@@ -3820,7 +3836,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 10.05,
+  "score": 10.03,
   "cluster": "35aaef9b3b67"
  },
  {
@@ -3836,7 +3852,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 16.05,
+  "score": 16.03,
   "cluster": "a9c23dd0a010"
  },
  {
@@ -3852,7 +3868,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 14.55,
+  "score": 14.53,
   "cluster": "58ae115bcd69"
  },
  {
@@ -3868,7 +3884,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.54,
+  "score": 8.52,
   "cluster": "0e32a492eb7b"
  },
  {
@@ -3884,7 +3900,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 13.03,
+  "score": 13.01,
   "cluster": "48d1f073f3c9"
  },
  {
@@ -3900,7 +3916,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 5,
-  "score": 20.49,
+  "score": 20.47,
   "cluster": "a9c23dd0a010"
  },
  {
@@ -3916,7 +3932,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 9.98,
+  "score": 9.96,
   "cluster": "7ca37dee7418"
  },
  {
@@ -3932,7 +3948,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.94,
+  "score": 9.92,
   "cluster": "fee8a7c231b7"
  },
  {
@@ -3947,9 +3963,9 @@
   "date": "2026-12-01T17:24:49.000Z",
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
-  "coverage": 1,
-  "score": 6.94,
-  "cluster": "9f6499a76d51"
+  "coverage": 2,
+  "score": 9.92,
+  "cluster": "c1ca1dfaab26"
  },
  {
   "id": "dbd03dbe9cd9",
@@ -3964,7 +3980,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 14.41,
+  "score": 14.39,
   "cluster": "dbd03dbe9cd9"
  },
  {
@@ -3980,7 +3996,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.9,
+  "score": 9.88,
   "cluster": "75d6b4a4987b"
  },
  {
@@ -3996,7 +4012,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 11.39,
+  "score": 11.37,
   "cluster": "6b0e4bd39d10"
  },
  {
@@ -4012,7 +4028,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.88,
+  "score": 6.86,
   "cluster": "e2421c8331e1"
  },
  {
@@ -4028,7 +4044,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.88,
+  "score": 6.86,
   "cluster": "3171bbb75d02"
  },
  {
@@ -4044,7 +4060,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.87,
+  "score": 6.85,
   "cluster": "07297b72c5bf"
  },
  {
@@ -4060,7 +4076,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.85,
+  "score": 6.83,
   "cluster": "4519a293f979"
  },
  {
@@ -4076,7 +4092,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 11.35,
+  "score": 11.33,
   "cluster": "f685c5438649"
  },
  {
@@ -4092,7 +4108,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 1,
-  "score": 9.83,
+  "score": 9.81,
   "cluster": "08474c89615a"
  },
  {
@@ -4108,7 +4124,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 17.3,
+  "score": 17.28,
   "cluster": "c911d325043c"
  },
  {
@@ -4124,7 +4140,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.3,
+  "score": 8.28,
   "cluster": "f5b4375853fe"
  },
  {
@@ -4140,7 +4156,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.8,
+  "score": 6.78,
   "cluster": "d473d0f838be"
  },
  {
@@ -4156,7 +4172,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.8,
+  "score": 6.78,
   "cluster": "78971010b96d"
  },
  {
@@ -4172,7 +4188,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 12.8,
+  "score": 12.77,
   "cluster": "48b61342ef8b"
  },
  {
@@ -4188,7 +4204,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.79,
+  "score": 6.77,
   "cluster": "34b104856815"
  },
  {
@@ -4204,7 +4220,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 12.75,
+  "score": 12.73,
   "cluster": "002e2751c575"
  },
  {
@@ -4220,7 +4236,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 5,
-  "score": 18.73,
+  "score": 18.71,
   "cluster": "39c1487b34cc"
  },
  {
@@ -4236,7 +4252,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 8.23,
+  "score": 8.2,
   "cluster": "64e2fb26c705"
  },
  {
@@ -4252,7 +4268,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.72,
+  "score": 6.7,
   "cluster": "507d53730fec"
  },
  {
@@ -4268,7 +4284,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.72,
+  "score": 9.69,
   "cluster": "3aff3241542c"
  },
  {
@@ -4284,7 +4300,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.72,
+  "score": 9.69,
   "cluster": "d8edc094eeae"
  },
  {
@@ -4300,7 +4316,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.21,
+  "score": 8.19,
   "cluster": "bf1b1a2fc2a5"
  },
  {
@@ -4316,7 +4332,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.71,
+  "score": 9.69,
   "cluster": "c0e0f43566fe"
  },
  {
@@ -4332,7 +4348,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.68,
+  "score": 5.66,
   "cluster": "8c458ee050fe"
  },
  {
@@ -4348,7 +4364,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.17,
+  "score": 8.15,
   "cluster": "df98e8728380"
  },
  {
@@ -4364,7 +4380,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.6,
+  "score": 6.58,
   "cluster": "60d70c9f709d"
  },
  {
@@ -4380,7 +4396,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.09,
+  "score": 11.07,
   "cluster": "3bb57dd14eba"
  },
  {
@@ -4396,7 +4412,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.59,
+  "score": 6.57,
   "cluster": "173c527f94ae"
  },
  {
@@ -4412,7 +4428,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.58,
+  "score": 9.56,
   "cluster": "ae603e9c7422"
  },
  {
@@ -4428,7 +4444,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 5,
-  "score": 18.57,
+  "score": 18.54,
   "cluster": "1abeda95f418"
  },
  {
@@ -4444,7 +4460,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 9.55,
+  "score": 9.53,
   "cluster": "3aff3241542c"
  },
  {
@@ -4460,7 +4476,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.55,
+  "score": 6.53,
   "cluster": "d6ece9b332e3"
  },
  {
@@ -4476,7 +4492,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.04,
+  "score": 8.02,
   "cluster": "41a86f271246"
  },
  {
@@ -4492,7 +4508,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.54,
+  "score": 6.52,
   "cluster": "41b26c80d28e"
  },
  {
@@ -4508,7 +4524,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 14.01,
+  "score": 13.99,
   "cluster": "966911e18fb8"
  },
  {
@@ -4524,7 +4540,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.47,
+  "score": 6.45,
   "cluster": "95eb1e4fe594"
  },
  {
@@ -4540,7 +4556,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.47,
+  "score": 6.44,
   "cluster": "7071b01fd00c"
  },
  {
@@ -4556,7 +4572,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.95,
+  "score": 7.93,
   "cluster": "46bae1000a46"
  },
  {
@@ -4572,7 +4588,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.43,
+  "score": 8.41,
   "cluster": "657175c20d1a"
  },
  {
@@ -4588,7 +4604,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.43,
+  "score": 6.41,
   "cluster": "efb1983fa24b"
  },
  {
@@ -4604,7 +4620,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 15.43,
+  "score": 15.41,
   "cluster": "f560013f3a95"
  },
  {
@@ -4620,7 +4636,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.38,
+  "score": 6.36,
   "cluster": "d7e61f90e7df"
  },
  {
@@ -4636,7 +4652,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.36,
+  "score": 6.34,
   "cluster": "7d4f55f52a4d"
  },
  {
@@ -4652,7 +4668,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.34,
+  "score": 6.32,
   "cluster": "18262c078e8f"
  },
  {
@@ -4668,7 +4684,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 13.84,
+  "score": 13.82,
   "cluster": "dbd03dbe9cd9"
  },
  {
@@ -4684,7 +4700,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.84,
+  "score": 7.82,
   "cluster": "ff1a5d92515c"
  },
  {
@@ -4700,7 +4716,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 12.34,
+  "score": 12.32,
   "cluster": "3d6fc5218f7d"
  },
  {
@@ -4716,7 +4732,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": -5.69,
+  "score": -5.71,
   "cluster": "bdc95794aefc"
  },
  {
@@ -4732,7 +4748,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.3,
+  "score": 6.27,
   "cluster": "daab4e4b5159"
  },
  {
@@ -4748,7 +4764,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.25,
+  "score": 6.23,
   "cluster": "fee6853ed5bd"
  },
  {
@@ -4764,7 +4780,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 5,
-  "score": 18.23,
+  "score": 18.21,
   "cluster": "bf9e968866a4"
  },
  {
@@ -4780,7 +4796,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 9.23,
+  "score": 9.21,
   "cluster": "9bef602ffd4d"
  },
  {
@@ -4796,7 +4812,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.23,
+  "score": 9.21,
   "cluster": "966911e18fb8"
  },
  {
@@ -4812,7 +4828,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 9.21,
+  "score": 9.19,
   "cluster": "3d6cb8928b31"
  },
  {
@@ -4828,7 +4844,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.7,
+  "score": 7.68,
   "cluster": "e2b91b92404e"
  },
  {
@@ -4844,7 +4860,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 13.69,
+  "score": 13.67,
   "cluster": "91808a9b191a"
  },
  {
@@ -4860,7 +4876,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.17,
+  "score": 6.15,
   "cluster": "e6b83dff08f9"
  },
  {
@@ -4876,7 +4892,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.17,
+  "score": 9.15,
   "cluster": "7c83d1c71fa5"
  },
  {
@@ -4892,7 +4908,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.67,
+  "score": 10.65,
   "cluster": "2c1aa88c770d"
  },
  {
@@ -4908,7 +4924,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 9.14,
+  "score": 9.12,
   "cluster": "7b62a5766205"
  },
  {
@@ -4924,7 +4940,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.14,
+  "score": 9.12,
   "cluster": "be7a26125d21"
  },
  {
@@ -4940,7 +4956,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.13,
+  "score": 6.11,
   "cluster": "5952b1cd9b8d"
  },
  {
@@ -4956,7 +4972,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 9.13,
+  "score": 9.11,
   "cluster": "27c297337043"
  },
  {
@@ -4972,7 +4988,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.13,
+  "score": 9.11,
   "cluster": "27c297337043"
  },
  {
@@ -4988,7 +5004,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.1,
+  "score": 9.07,
   "cluster": "65dd74735cef"
  },
  {
@@ -5004,7 +5020,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.08,
+  "score": 6.06,
   "cluster": "25b0eb28363b"
  },
  {
@@ -5020,7 +5036,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.58,
+  "score": 13.56,
   "cluster": "bc4c316fa31c"
  },
  {
@@ -5036,7 +5052,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.56,
+  "score": 13.54,
   "cluster": "4bf7fccf283b"
  },
  {
@@ -5052,7 +5068,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.56,
+  "score": 7.53,
   "cluster": "3a05a6b072ac"
  },
  {
@@ -5068,7 +5084,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 14.98,
+  "score": 14.96,
   "cluster": "30c37a821eab"
  },
  {
@@ -5084,7 +5100,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 8.95,
+  "score": 8.93,
   "cluster": "3d6fc5218f7d"
  },
  {
@@ -5100,7 +5116,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 5.92,
+  "score": 5.9,
   "cluster": "fd055cebe8a1"
  },
  {
@@ -5116,7 +5132,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 5.91,
+  "score": 5.89,
   "cluster": "ccad9fe2a503"
  },
  {
@@ -5132,7 +5148,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.91,
+  "score": 5.89,
   "cluster": "0d955a154fa9"
  },
  {
@@ -5148,7 +5164,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.91,
+  "score": 8.88,
   "cluster": "6ac8f4c9e280"
  },
  {
@@ -5164,7 +5180,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 10.38,
+  "score": 10.36,
   "cluster": "1c5f0979b056"
  },
  {
@@ -5180,7 +5196,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.86,
+  "score": 5.84,
   "cluster": "96c4ee34ed08"
  },
  {
@@ -5196,7 +5212,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.86,
+  "score": 5.84,
   "cluster": "b36413282aac"
  },
  {
@@ -5212,7 +5228,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 8.85,
+  "score": 8.82,
   "cluster": "c49735b23bf9"
  },
  {
@@ -5228,7 +5244,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 5.84,
+  "score": 5.82,
   "cluster": "97cbd1b32e25"
  },
  {
@@ -5244,7 +5260,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.83,
+  "score": 5.81,
   "cluster": "9b86f459f951"
  },
  {
@@ -5260,7 +5276,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 14.83,
+  "score": 14.81,
   "cluster": "c46d7a54a351"
  },
  {
@@ -5276,7 +5292,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.3,
+  "score": 13.28,
   "cluster": "21bc7205e2be"
  },
  {
@@ -5292,7 +5308,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.3,
+  "score": 7.28,
   "cluster": "51f2e059b730"
  },
  {
@@ -5308,7 +5324,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 5.8,
+  "score": 5.78,
   "cluster": "0fc5ce94676e"
  },
  {
@@ -5324,7 +5340,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 7.3,
+  "score": 7.28,
   "cluster": "4554733ce433"
  },
  {
@@ -5340,7 +5356,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 10.3,
+  "score": 10.28,
   "cluster": "be7a26125d21"
  },
  {
@@ -5356,7 +5372,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.8,
+  "score": 5.78,
   "cluster": "53c7e87fa4db"
  },
  {
@@ -5372,7 +5388,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 11.77,
+  "score": 11.75,
   "cluster": "48d1f073f3c9"
  },
  {
@@ -5388,7 +5404,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.76,
+  "score": 5.74,
   "cluster": "251792d2f7d7"
  },
  {
@@ -5404,7 +5420,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.23,
+  "score": 13.21,
   "cluster": "966911e18fb8"
  },
  {
@@ -5420,7 +5436,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.72,
+  "score": 11.7,
   "cluster": "8904209db8f9"
  },
  {
@@ -5436,7 +5452,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 11.66,
+  "score": 11.64,
   "cluster": "a40c35acc01a"
  },
  {
@@ -5452,7 +5468,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.14,
+  "score": 7.12,
   "cluster": "441bd10f0e10"
  },
  {
@@ -5468,7 +5484,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.63,
+  "score": 8.61,
   "cluster": "9dacb8f0e312"
  },
  {
@@ -5484,7 +5500,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.63,
+  "score": 5.6,
   "cluster": "ca2de843b004"
  },
  {
@@ -5500,7 +5516,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.08,
+  "score": 7.06,
   "cluster": "809a3c64341a"
  },
  {
@@ -5516,7 +5532,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 10.04,
+  "score": 10.02,
   "cluster": "cd00289ec244"
  },
  {
@@ -5532,7 +5548,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7,
+  "score": 6.98,
   "cluster": "d0579e524ad3"
  },
  {
@@ -5548,7 +5564,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.98,
+  "score": 6.96,
   "cluster": "fe4de4175847"
  },
  {
@@ -5564,7 +5580,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 5.47,
+  "score": 5.44,
   "cluster": "c9d56ccdab5d"
  },
  {
@@ -5580,7 +5596,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 15.97,
+  "score": 15.94,
   "cluster": "966911e18fb8"
  },
  {
@@ -5596,7 +5612,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.47,
+  "score": 5.44,
   "cluster": "bc6b6da0d814"
  },
  {
@@ -5612,7 +5628,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.46,
+  "score": 5.44,
   "cluster": "2804b9a2fc72"
  },
  {
@@ -5628,7 +5644,7 @@
   "noDate": false,
   "firstSeen": "2026-11-30T07:54:43.316Z",
   "coverage": 3,
-  "score": 12.95,
+  "score": 12.93,
   "cluster": "bc4c316fa31c"
  },
  {
@@ -5644,7 +5660,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 9.94,
+  "score": 9.92,
   "cluster": "6b8002d2021b"
  },
  {
@@ -5660,7 +5676,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 11.43,
+  "score": 11.41,
   "cluster": "48d1f073f3c9"
  },
  {
@@ -5676,7 +5692,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.42,
+  "score": 10.4,
   "cluster": "1c731f5b0621"
  },
  {
@@ -5692,7 +5708,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 12.92,
+  "score": 12.89,
   "cluster": "c9df8a168f0f"
  },
  {
@@ -5708,7 +5724,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.41,
+  "score": 5.39,
   "cluster": "3d7b5091e600"
  },
  {
@@ -5724,7 +5740,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 5.4,
+  "score": 5.38,
   "cluster": "c6a0d7109d82"
  },
  {
@@ -5740,7 +5756,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.39,
+  "score": 8.37,
   "cluster": "448d066f4564"
  },
  {
@@ -5756,7 +5772,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": -6.64,
+  "score": -6.66,
   "cluster": "4d719a8feaf2"
  },
  {
@@ -5772,7 +5788,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 12.79,
+  "score": 12.77,
   "cluster": "af1cceb10a0e"
  },
  {
@@ -5788,7 +5804,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.76,
+  "score": 6.74,
   "cluster": "9a849891d5c8"
  },
  {
@@ -5804,7 +5820,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.73,
+  "score": 6.71,
   "cluster": "ab4dbf565699"
  },
  {
@@ -5820,7 +5836,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 8.22,
+  "score": 8.2,
   "cluster": "65dd74735cef"
  },
  {
@@ -5836,7 +5852,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 8.21,
+  "score": 8.19,
   "cluster": "c911d325043c"
  },
  {
@@ -5852,7 +5868,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.2,
+  "score": 5.18,
   "cluster": "3ca05b6dbfce"
  },
  {
@@ -5868,7 +5884,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 8.2,
+  "score": 8.18,
   "cluster": "9ac471366f36"
  },
  {
@@ -5884,7 +5900,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 8.14,
+  "score": 8.12,
   "cluster": "1bc087f68136"
  },
  {
@@ -5900,7 +5916,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.14,
+  "score": 5.12,
   "cluster": "cd003a5d70b4"
  },
  {
@@ -5916,7 +5932,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 12.58,
+  "score": 12.56,
   "cluster": "21bc7205e2be"
  },
  {
@@ -5932,7 +5948,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.58,
+  "score": 9.56,
   "cluster": "f560013f3a95"
  },
  {
@@ -5948,7 +5964,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 8.08,
+  "score": 8.06,
   "cluster": "42da92b528f7"
  },
  {
@@ -5964,7 +5980,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 15.54,
+  "score": 15.52,
   "cluster": "347942ad9354"
  },
  {
@@ -5980,7 +5996,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 4.97,
+  "score": 4.94,
   "cluster": "8a886a722a60"
  },
  {
@@ -5996,7 +6012,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 12.95,
+  "score": 12.93,
   "cluster": "1abeda95f418"
  },
  {
@@ -6012,7 +6028,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.94,
+  "score": 7.92,
   "cluster": "5796df6b335f"
  },
  {
@@ -6028,7 +6044,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 6.44,
+  "score": 6.42,
   "cluster": "bf0dc8d6ca2a"
  },
  {
@@ -6044,7 +6060,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 7.89,
+  "score": 7.87,
   "cluster": "2caa7bca76c6"
  },
  {
@@ -6060,7 +6076,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 9.34,
+  "score": 9.32,
   "cluster": "7171b122f52e"
  },
  {
@@ -6076,7 +6092,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.8,
+  "score": 13.78,
   "cluster": "fd40b457fc9a"
  },
  {
@@ -6092,7 +6108,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 4.8,
+  "score": 4.78,
   "cluster": "8e5b05f5bf79"
  },
  {
@@ -6108,7 +6124,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 7.8,
+  "score": 7.78,
   "cluster": "b9da48a799dd"
  },
  {
@@ -6124,7 +6140,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 7.79,
+  "score": 7.77,
   "cluster": "ae603e9c7422"
  },
  {
@@ -6140,7 +6156,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 7.73,
+  "score": 7.7,
   "cluster": "08a384c8dc41"
  },
  {
@@ -6156,7 +6172,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.72,
+  "score": 10.7,
   "cluster": "0c8d94d40fdc"
  },
  {
@@ -6172,7 +6188,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 4.72,
+  "score": 4.7,
   "cluster": "26f803181209"
  },
  {
@@ -6188,7 +6204,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 4.72,
+  "score": 4.69,
   "cluster": "a589cd81a06d"
  },
  {
@@ -6204,7 +6220,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 12.19,
+  "score": 12.17,
   "cluster": "347942ad9354"
  },
  {
@@ -6220,7 +6236,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 6.13,
+  "score": 6.11,
   "cluster": "0bb683006631"
  },
  {
@@ -6236,7 +6252,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.63,
+  "score": 10.6,
   "cluster": "c46d7a54a351"
  },
  {
@@ -6252,7 +6268,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 6.09,
+  "score": 6.07,
   "cluster": "8a8a58328a4d"
  },
  {
@@ -6268,7 +6284,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 4.55,
+  "score": 4.53,
   "cluster": "60f82c8720ae"
  },
  {
@@ -6284,7 +6300,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 4,
-  "score": 16.53,
+  "score": 16.51,
   "cluster": "c9df8a168f0f"
  },
  {
@@ -6300,7 +6316,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 10.49,
+  "score": 10.47,
   "cluster": "79bb579bf9db"
  },
  {
@@ -6316,7 +6332,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.97,
+  "score": 5.95,
   "cluster": "5ac734f85ea0"
  },
  {
@@ -6332,7 +6348,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.97,
+  "score": 5.95,
   "cluster": "56a7873f664c"
  },
  {
@@ -6348,7 +6364,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.94,
+  "score": 5.92,
   "cluster": "9372165543e3"
  },
  {
@@ -6364,7 +6380,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 10.41,
+  "score": 10.39,
   "cluster": "2f71edb342d8"
  },
  {
@@ -6380,7 +6396,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.72,
+  "score": 5.7,
   "cluster": "19a90afe3993"
  },
  {
@@ -6396,7 +6412,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.67,
+  "score": 5.65,
   "cluster": "51c0ae2ecd2d"
  },
  {
@@ -6412,7 +6428,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 3,
-  "score": 10.13,
+  "score": 10.11,
   "cluster": "f560013f3a95"
  },
  {
@@ -6428,7 +6444,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.07,
+  "score": 13.05,
   "cluster": "347942ad9354"
  },
  {
@@ -6444,7 +6460,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 4.02,
+  "score": 4,
   "cluster": "ed29b0e4fc2d"
  },
  {
@@ -6460,7 +6476,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 9.96,
+  "score": 9.94,
   "cluster": "3d6fc5218f7d"
  },
  {
@@ -6476,7 +6492,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 11.44,
+  "score": 11.42,
   "cluster": "4264cfab7221"
  },
  {
@@ -6492,7 +6508,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 4.83,
+  "score": 4.81,
   "cluster": "cf0badc5c1f7"
  },
  {
@@ -6508,7 +6524,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 12.2,
+  "score": 12.18,
   "cluster": "8904209db8f9"
  },
  {
@@ -6524,7 +6540,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 6.15,
+  "score": 6.13,
   "cluster": "f5f91d6cd990"
  },
  {
@@ -6540,7 +6556,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 2,
-  "score": 7.63,
+  "score": 7.61,
   "cluster": "db8c86268ab0"
  },
  {
@@ -6556,7 +6572,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "d4dbf5271551"
  },
  {
@@ -6572,7 +6588,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "6f8030cf72b1"
  },
  {
@@ -6588,7 +6604,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "03aa2bd90a50"
  },
  {
@@ -6604,7 +6620,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "474e3d316c4c"
  },
  {
@@ -6620,7 +6636,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "53aaee65a5b5"
  },
  {
@@ -6636,7 +6652,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "5104bc0794ab"
  },
  {
@@ -6652,7 +6668,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "888eada4bfa6"
  },
  {
@@ -6668,7 +6684,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "d6fa8aa36061"
  },
  {
@@ -6684,7 +6700,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "9f7cc1ff8a94"
  },
  {
@@ -6700,7 +6716,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "f89c6ef61f3f"
  },
  {
@@ -6716,7 +6732,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "9335226fdd76"
  },
  {
@@ -6732,7 +6748,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": -8.87,
+  "score": -8.89,
   "cluster": "687b7ba02e9e"
  },
  {
@@ -6748,7 +6764,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 1,
-  "score": 4.56,
+  "score": 4.54,
   "cluster": "3c9fee682a46"
  },
  {
@@ -6764,7 +6780,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 6.03,
+  "score": 6.01,
   "cluster": "0bb01f95a88b"
  },
  {
@@ -6780,7 +6796,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 3.02,
+  "score": 3,
   "cluster": "b7bf78febe24"
  },
  {
@@ -6796,7 +6812,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 3.02,
+  "score": 3,
   "cluster": "713d221c4121"
  },
  {
@@ -6812,7 +6828,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 5.64,
+  "score": 5.61,
   "cluster": "0fdf8bdbb042"
  },
  {
@@ -6828,7 +6844,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 3,
-  "score": 13.1,
+  "score": 13.08,
   "cluster": "4264cfab7221"
  },
  {
@@ -6844,7 +6860,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 4,
-  "score": 14.24,
+  "score": 14.22,
   "cluster": "bf9e968866a4"
  },
  {
@@ -6860,7 +6876,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 2.05,
+  "score": 2.03,
   "cluster": "ce3a8bd6f7e7"
  },
  {
@@ -6876,7 +6892,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 2.05,
+  "score": 2.03,
   "cluster": "f8a57a3c6430"
  },
  {
@@ -6892,7 +6908,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 2,
-  "score": 4.85,
+  "score": 4.83,
   "cluster": "1f855e896b16"
  },
  {
@@ -6908,7 +6924,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.435Z",
   "coverage": 1,
-  "score": 1.77,
+  "score": 1.75,
   "cluster": "d93edffd8662"
  },
  {
@@ -6924,7 +6940,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T22:28:45.434Z",
   "coverage": 1,
-  "score": 4.77,
+  "score": 4.75,
   "cluster": "5e3fdfe32e56"
  },
  {
@@ -6940,7 +6956,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 3.22,
+  "score": 3.2,
   "cluster": "5f4d25aa66a3"
  },
  {
@@ -6956,7 +6972,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 3,
-  "score": 7.7,
+  "score": 7.68,
   "cluster": "e4224b3c00f8"
  },
  {
@@ -6972,7 +6988,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 4,
-  "score": 10.66,
+  "score": 10.64,
   "cluster": "1c731f5b0621"
  },
  {
@@ -6988,7 +7004,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 2,
-  "score": 4.64,
+  "score": 4.61,
   "cluster": "ebc20cd76bdf"
  },
  {
@@ -7004,7 +7020,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.63,
+  "score": 1.61,
   "cluster": "e5a1b63ea89d"
  },
  {
@@ -7020,7 +7036,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.63,
+  "score": 1.61,
   "cluster": "c12ac1e11999"
  },
  {
@@ -7036,7 +7052,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 1,
-  "score": 1.63,
+  "score": 1.61,
   "cluster": "a46d25565423"
  },
  {
@@ -7052,7 +7068,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 3,
-  "score": 7.5,
+  "score": 7.48,
   "cluster": "e61404b6ba5d"
  },
  {
@@ -7068,7 +7084,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 2,
-  "score": 4.49,
+  "score": 4.47,
   "cluster": "eeba06b4fb35"
  },
  {
@@ -7084,7 +7100,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": -10.53,
+  "score": -10.56,
   "cluster": "4dbf22084a20"
  },
  {
@@ -7100,7 +7116,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 4.46,
+  "score": 4.44,
   "cluster": "1f855e896b16"
  },
  {
@@ -7116,7 +7132,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 3,
-  "score": 7.45,
+  "score": 7.43,
   "cluster": "42f62681bfa3"
  },
  {
@@ -7132,7 +7148,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.44,
+  "score": 1.41,
   "cluster": "62ba81bb37af"
  },
  {
@@ -7148,7 +7164,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 1,
-  "score": 2.9,
+  "score": 2.88,
   "cluster": "995b508e7bae"
  },
  {
@@ -7164,7 +7180,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 4.38,
+  "score": 4.36,
   "cluster": "42f62681bfa3"
  },
  {
@@ -7180,7 +7196,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 3,
-  "score": 8.88,
+  "score": 8.86,
   "cluster": "58ae115bcd69"
  },
  {
@@ -7196,7 +7212,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 1,
-  "score": 2.87,
+  "score": 2.85,
   "cluster": "ef242849c31a"
  },
  {
@@ -7212,7 +7228,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 5.84,
+  "score": 5.82,
   "cluster": "e37de0639580"
  },
  {
@@ -7228,7 +7244,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 2,
-  "score": 4.33,
+  "score": 4.31,
   "cluster": "8c1b1736b94b"
  },
  {
@@ -7244,7 +7260,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 5.82,
+  "score": 5.8,
   "cluster": "75d6b4a4987b"
  },
  {
@@ -7260,7 +7276,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.32,
+  "score": 1.3,
   "cluster": "cda2fb93cb63"
  },
  {
@@ -7276,7 +7292,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": -10.7,
+  "score": -10.72,
   "cluster": "22e3e5542924"
  },
  {
@@ -7292,7 +7308,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.3,
+  "score": 1.28,
   "cluster": "14310cfad9b6"
  },
  {
@@ -7308,7 +7324,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 5.79,
+  "score": 5.77,
   "cluster": "fb28eebcd818"
  },
  {
@@ -7324,7 +7340,7 @@
   "noDate": false,
   "firstSeen": "2026-11-28T07:32:18.660Z",
   "coverage": 1,
-  "score": -10.73,
+  "score": -10.75,
   "cluster": "6b0ef3f83195"
  },
  {
@@ -7340,7 +7356,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 3,
-  "score": 7.25,
+  "score": 7.23,
   "cluster": "e4224b3c00f8"
  },
  {
@@ -7356,7 +7372,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 1,
-  "score": 1.24,
+  "score": 1.22,
   "cluster": "0df12ba52e57"
  },
  {
@@ -7372,7 +7388,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 2,
-  "score": -7.79,
+  "score": -7.81,
   "cluster": "fd29c5b33a19"
  },
  {
@@ -7388,7 +7404,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.21,
+  "score": 1.18,
   "cluster": "486a54de4c20"
  },
  {
@@ -7404,7 +7420,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 4.15,
+  "score": 4.13,
   "cluster": "943c892526c8"
  },
  {
@@ -7420,7 +7436,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.15,
+  "score": 1.13,
   "cluster": "c88caad4cbb5"
  },
  {
@@ -7436,7 +7452,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 3,
-  "score": 7.15,
+  "score": 7.13,
   "cluster": "f3352da593e7"
  },
  {
@@ -7452,7 +7468,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 2.64,
+  "score": 2.62,
   "cluster": "174f4ab50dd6"
  },
  {
@@ -7468,7 +7484,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 3,
-  "score": 7.13,
+  "score": 7.11,
   "cluster": "39c1487b34cc"
  },
  {
@@ -7484,7 +7500,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 2.63,
+  "score": 2.61,
   "cluster": "6a845cde9949"
  },
  {
@@ -7500,7 +7516,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.13,
+  "score": 1.11,
   "cluster": "91d129117c1c"
  },
  {
@@ -7516,7 +7532,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 7.13,
+  "score": 7.11,
   "cluster": "b92e380781e9"
  },
  {
@@ -7532,7 +7548,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 3,
-  "score": 7.13,
+  "score": 7.11,
   "cluster": "e4224b3c00f8"
  },
  {
@@ -7548,7 +7564,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 2.61,
+  "score": 2.59,
   "cluster": "20a16f890909"
  },
  {
@@ -7564,7 +7580,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 2,
-  "score": 8.61,
+  "score": 8.59,
   "cluster": "5676c8a8f578"
  },
  {
@@ -7580,7 +7596,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 5.6,
+  "score": 5.58,
   "cluster": "30fb7d3d232d"
  },
  {
@@ -7596,7 +7612,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.006Z",
   "coverage": 1,
-  "score": 2.6,
+  "score": 2.58,
   "cluster": "c207b5aa4bfe"
  },
  {
@@ -7612,7 +7628,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 1.08,
+  "score": 1.06,
   "cluster": "585dbacc13e4"
  },
  {
@@ -7628,7 +7644,7 @@
   "noDate": false,
   "firstSeen": "2026-12-01T01:47:24.005Z",
   "coverage": 1,
-  "score": 2.53,
+  "score": 2.5,
   "cluster": "5f90ed0e664d"
  },
  {
@@ -10526,22 +10542,6 @@
   "coverage": 1,
   "score": 1,
   "cluster": "a5f36b43bda0"
- },
- {
-  "id": "379d99ea0778",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Can Eisenkot break Israel’s political deadlock?",
-  "excerpt": "The prime minister-designate faces a December 6 deadline to form a coalition.",
-  "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?resize=1920%2C1080&quality=80",
-  "date": "2026-11-30T18:30:09.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-01T01:47:24.006Z",
-  "coverage": 3,
-  "score": 8.5,
-  "cluster": "48b61342ef8b"
  },
  {
   "id": "fc34ce4ce4d2",
