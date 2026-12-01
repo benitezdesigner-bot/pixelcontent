@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Panel de clientes · PixelContent</title>
+<style>
+:root{--bg:#0b0d12;--card:#141821;--line:#262c3a;--txt:#f2f4f8;--mut:#9aa3b5;--acc:#7c5cff;--acc2:#22d3ee}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:18px 22px;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800}.dot{width:14px;height:14px;border-radius:4px;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.main{max-width:1150px;margin:0 auto;padding:22px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.kpi b{font-size:30px;display:block}.kpi span{color:var(--mut);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+input,select,button{font:inherit;color:var(--txt);background:#10131a;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+button,.btn{cursor:pointer;text-decoration:none;font-size:14px}.btn{display:inline-block;background:#10131a;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--txt)}
+.pri{background:linear-gradient(135deg,var(--acc),#5b8cff);border:0;font-weight:700}
+.lead{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:14px;align-items:start}
+.lead h3{margin:8px 0 4px;font-size:17px}.mut{color:var(--mut);font-size:13px;line-height:1.6}
+.tag{display:inline-block;padding:3px 9px;border-radius:99px;font-size:12px;font-weight:700;margin-right:6px}
+.c{background:rgba(255,99,71,.18);color:#ff8a70}.t{background:rgba(250,204,21,.15);color:#facc15}.f{background:rgba(56,189,248,.15);color:#7dd3fc}
+.det{font-size:14px;line-height:1.7}.det b{color:var(--mut);font-weight:600}
+.acts{display:flex;flex-direction:column;gap:6px;min-width:170px}.wa{background:#25d366;color:#06240f;border:0;font-weight:700;text-align:center}
+.del{background:transparent;color:#ff7a7a;border:0;font-size:12px;padding:4px}
+.login{max-width:360px;margin:12vh auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.login input,.login button{width:100%;margin-top:10px}.empty{text-align:center;color:var(--mut);padding:50px}.err{color:#ff7a7a;font-size:14px;min-height:20px;margin-top:8px}
+@media(max-width:760px){.lead{grid-template-columns:1fr}.acts{min-width:0}}
+</style></head><body>
+<form class="login" id="login">
+  <div class="brand"><span class="dot"></span>PIXELCONTENT</div>
+  <h2>Panel de clientes</h2>
+  <input type="password" id="clave" placeholder="Contraseña" autofocus>
+  <button class="pri">Entrar</button>
+  <div class="err" id="err"></div>
+</form>
+<div id="app" style="display:none">
+  <div class="top"><div class="brand"><span class="dot"></span>PIXELCONTENT · Panel de clientes</div>
+    <div><button class="btn" id="csv">⬇ Exportar CSV</button> <button class="btn" id="reload">↻ Actualizar</button> <button class="btn" id="salir">Salir</button></div></div>
+  <div class="main">
+    <div class="kpis" id="kpis"></div>
+    <div class="bar">
+      <input id="q" placeholder="Buscar nombre, negocio, teléfono…" style="flex:1;min-width:200px">
+      <select id="fn"><option value="">Todos los niveles</option><option value="c">🔥 Calientes</option><option value="t">🟡 Tibios</option><option value="f">❄️ Fríos</option></select>
+      <select id="fe"><option value="">Todos los estados</option></select>
+    </div>
+    <div id="lista"></div>
+  </div>
+</div>
+<script>
+(function(){
+  var API='https://n8n.srv2084195.hstgr.cloud/webhook/pixelcontent/panel/';
+  var ESTADOS=['Nuevo','Contactado','Propuesta enviada','Cerrado','Descartado'];
+  var clave='',leads=[];
+  function $(i){return document.getElementById(i)}
+  function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function api(acc,extra){var b=Object.assign({clave:clave},extra||{});
+    return fetch(API+acc,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(function(r){return r.json()})}
+  function nivel(p){return p>=5?['c','🔥 Caliente']:p>=3?['t','🟡 Tibio']:['f','❄️ Frío']}
+  ESTADOS.forEach(function(s){var o=document.createElement('option');o.textContent=s;$('fe').appendChild(o)});
+
+  function cargar(){
+    return api('listar').then(function(r){
+      if(!r||!r.ok){throw new Error('clave')}
+      leads=(r.leads||[]).sort(function(a,b){return String(b.createdAt).localeCompare(String(a.createdAt))});
+      $('login').style.display='none';$('app').style.display='block';pintar();
+    });
+  }
+  $('login').onsubmit=function(ev){ev.preventDefault();clave=$('clave').value;$('err').textContent='Entrando…';
+    cargar().then(function(){try{sessionStorage.setItem('pc_clave',clave)}catch(x){}})
+      .catch(function(){$('err').textContent='Contraseña incorrecta o sin conexión.'})};
+  $('salir').onclick=function(){try{sessionStorage.removeItem('pc_clave')}catch(x){};location.reload()};
+  $('reload').onclick=function(){cargar()};
+  ['q','fn','fe'].forEach(function(i){$(i).oninput=pintar});
+
+  function pintar(){
+    var tot=leads.length,cal=0,tib=0,nue=0;
+    leads.forEach(function(l){var p=+l.puntaje||0;if(p>=5)cal++;else if(p>=3)tib++;if((l.estado||'Nuevo')==='Nuevo')nue++});
+    $('kpis').innerHTML=[[tot,'Total de solicitudes'],[cal,'🔥 Calientes'],[tib,'🟡 Tibios'],[tot-cal-tib,'❄️ Fríos'],[nue,'Sin contactar']]
+      .map(function(k){return '<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'}).join('');
+    var q=$('q').value.toLowerCase(),fn=$('fn').value,fe=$('fe').value;
+    var vis=leads.filter(function(l){var p=+l.puntaje||0;
+      if(fn==='c'&&p<5)return false;if(fn==='t'&&(p<3||p>=5))return false;if(fn==='f'&&p>=3)return false;
+      if(fe&&(l.estado||'Nuevo')!==fe)return false;
+      if(q&&JSON.stringify(l).toLowerCase().indexOf(q)<0)return false;return true});
+    if(!vis.length){$('lista').innerHTML='<div class="empty">'+(tot?'No hay solicitudes con esos filtros.':'Todavía no hay solicitudes.')+'</div>';return}
+    $('lista').innerHTML=vis.map(function(l){
+      var n=nivel(+l.puntaje||0),tel=String(l.telefono||'').replace(/\D/g,'');if(tel.length===10)tel='1'+tel;
+      var msg='Hola '+(l.nombre||'')+', soy de PixelContent. Recibimos tus respuestas sobre '+(l.negocio||'tu negocio')+' y ya tenemos ideas para ti. ¿Cuándo te queda bien una llamada de 15 minutos?';
+      var f=l.createdAt?new Date(l.createdAt).toLocaleString('es-US',{dateStyle:'medium',timeStyle:'short'}):'';
+      return '<div class="lead"><div><span class="tag '+n[0]+'">'+n[1]+'</span><span class="mut">'+e(f)+'</span>'+
+        '<h3>'+e(l.nombre)+'</h3><div class="mut">🏢 '+e(l.negocio)+'<br>📞 '+e(l.telefono)+(l.email?'<br>✉️ '+e(l.email):'')+(l.redes?'<br>🔗 '+e(l.redes):'')+'</div></div>'+
+        '<div class="det"><b>Metas:</b> '+e(l.meta)+'<br><b>Servicios:</b> '+e(l.servicio)+'<br><b>Presupuesto:</b> '+e(l.presupuesto)+'<br><b>Inicio:</b> '+e(l.inicio)+(l.nota?'<br><b>Nota:</b> '+e(l.nota):'')+'</div>'+
+        '<div class="acts"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/'+tel+'?text='+encodeURIComponent(msg)+'">💬 WhatsApp</a>'+
+        '<select data-id="'+l.id+'" class="est">'+ESTADOS.map(function(s){return '<option'+((l.estado||'Nuevo')===s?' selected':'')+'>'+s+'</option>'}).join('')+'</select>'+
+        '<button class="del" data-id="'+l.id+'">Borrar</button></div></div>';
+    }).join('');
+    [].forEach.call(document.querySelectorAll('.est'),function(s){s.onchange=function(){
+      var id=+s.dataset.id;api('estado',{id:id,estado:s.value}).then(function(){leads.forEach(function(l){if(l.id===id)l.estado=s.value});pintar()})}});
+    [].forEach.call(document.querySelectorAll('.del'),function(b){b.onclick=function(){
+      if(b.dataset.ok!=='1'){b.dataset.ok='1';b.textContent='¿Seguro? Toca otra vez';return}
+      var id=+b.dataset.id;api('borrar',{id:id}).then(function(){leads=leads.filter(function(l){return l.id!==id});pintar()})}});
+  }
+  $('csv').onclick=function(){
+    var cols=['createdAt','nivel','estado','nombre','telefono','email','negocio','redes','meta','servicio','presupuesto','inicio','nota'];
+    var rows=[cols].concat(leads.map(function(l){return cols.map(function(c){return l[c]==null?'':l[c]})}));
+    var csv='﻿'+rows.map(function(r){return r.map(function(v){return '"'+String(v).replace(/"/g,'""')+'"'}).join(',')}).join('\n');
+    var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='leads-pixelcontent.csv';a.click();
+  };
+  try{var s=sessionStorage.getItem('pc_clave');if(s){clave=s;cargar().catch(function(){})}}catch(x){}
+})();
+</script>
+</body></html>
