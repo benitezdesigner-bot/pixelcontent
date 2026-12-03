@@ -1,12 +1,11 @@
-# Reconstruye PixelContent 5 veces al día y lo publica (GitHub Pages o Hostinger por FTP).
+# Reconstruye PixelContent cada 2 horas y lo publica (GitHub Pages o Hostinger por FTP).
 # Si la variable DEPLOY_TARGET vale "github", publica en GitHub Pages en su lugar.
 name: Actualizar noticias
 
 on:
   schedule:
-    # 5 veces al día (hora UTC): 00:07, 04:07, 12:07, 16:07 y 20:07
-    # = 6:07, 10:07, 14:07, 18:07 y 22:07 en Texas (hora Central); solo escribe notas de noticias nuevas
-    - cron: "7 0,4,12,16,20 * * *"
+    # Cada 2 horas, al minuto 7 (12 veces al día); solo escribe notas de noticias nuevas
+    - cron: "7 */2 * * *"
   workflow_dispatch: {} # botón "Run workflow" para actualizar a mano
   push:
     branches: [main]
