@@ -222,9 +222,11 @@ export function renderSite({ editions, summaries, markets, analysis, root }) {
     const own = editions[lang].filter((s) => sums[s.id]);
     // secciones nuevas o con pocas notas propias (p. ej. Freak News al arrancar) muestran también los avances del RSS
     const ownPerCat = own.reduce((m, s) => ((m[s.cat] = (m[s.cat] || 0) + 1), m), {});
+    const ageH = (s) => (Date.now() - Date.parse(s.date)) / 3600e3;
+    // los avances del RSS de las últimas 6 horas siempre entran, para que la portada tenga lo más nuevo
     const stories =
       own.length >= config.ai.minOwnToShowOnly
-        ? [...own, ...editions[lang].filter((s) => !sums[s.id] && (ownPerCat[s.cat] || 0) < 6)]
+        ? [...own, ...editions[lang].filter((s) => !sums[s.id] && ((ownPerCat[s.cat] || 0) < 6 || ageH(s) < 6))]
         : editions[lang];
     const base = lang === "en" ? "" : "es/";
 
@@ -242,7 +244,8 @@ export function renderSite({ editions, summaries, markets, analysis, root }) {
     const rank = (s) => s.score + (sums[s.id] ? 6 : 0);
     const byScore = distinct([...stories].sort((a, b) => rank(b) - rank(a)));
     const byDate = [...stories].sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
-    const recentScored = byScore.filter((s) => Date.now() - Date.parse(s.date) < 36 * 3600e3);
+    // portada: primero lo de las últimas 12 horas; si hay pocas, se amplía a 24 y luego a 36
+    const recentScored = [12, 24, 36].map((h) => byScore.filter((s) => ageH(s) < h)).find((l) => l.length > 10) || [];
 
     // ── piezas ──────────────────────────────────────────────
     const thumb = (s, cls = "") => {
