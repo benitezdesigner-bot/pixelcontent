@@ -404,6 +404,20 @@ section{padding:72px 0}
 .final h2 em{color:var(--sun)}
 .final p{color:#C4D8D6;font-size:19px;max-width:54ch;margin:18px 0 30px}
 .final .btn-sun{font-size:19px;padding:20px 30px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:820px}
+.step{background:var(--ink2);border:1px solid #1F5258;border-radius:4px;padding:24px;display:grid;gap:10px;align-content:start;justify-items:start}
+.step .sn{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sun)}
+.step h3{font-size:25px;color:#fff}
+.final .step p{font-size:16px;margin:0 0 8px}
+.final .step .btn{font-size:17px;padding:16px 24px}
+.btn-pay{background:#fff;color:var(--ink);box-shadow:0 6px 0 #9FB8B5}
+.btn-pay:hover{transform:translateY(2px);box-shadow:0 4px 0 #9FB8B5}
+.safe{display:flex;gap:16px;align-items:flex-start;max-width:820px;margin-top:16px;border-left:4px solid var(--sun);background:rgba(255,255,255,.05);padding:18px 20px;border-radius:0 4px 4px 0}
+.safe svg{flex:none;width:40px;height:40px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.safe svg .a{stroke:var(--sun)}
+.final .safe p{margin:0;font-size:16px;max-width:none}
+.safe b{color:#fff}
+@media (max-width:700px){.steps{grid-template-columns:1fr}}
 .alt{font-size:15px;color:#A9C4C2;margin-top:18px}
 .alt b{color:#fff;font-weight:600}
 .foot{border-top:1px solid #1F5258;margin-top:56px;padding-top:20px;font-size:13.5px;color:#8FAAA9;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -411,10 +425,26 @@ section{padding:72px 0}
 <section class="final" id="aprobar">
   <div class="wrap">
     <h2>Dr. Fernández, empecemos <em>esta semana</em>.</h2>
-    <p>Al aprobar, arrancamos con su perfil de Google y la optimización de su web. En dos semanas tendrá los cimientos listos y la fecha de grabación en su clínica.</p>
-    <a class="btn btn-sun" href="https://wa.me/14695533159?text=Hola%20Armando%2C%20apruebo%20el%20presupuesto%20de%20inicio%20de%20%241%2C500%20para%20Cardenas%20International%20Medical%20Center.%20%C2%BFCu%C3%A1l%20es%20el%20siguiente%20paso%3F" target="_blank" rel="noopener">Aprobar presupuesto de inicio · $1,500</a>
-    <p class="alt">Se paga en dos partes: <b>$900 al aprobar</b> y <b>$600 al entregar la Fase 1</b>.</p>
-    <p class="alt">El botón abre WhatsApp con el mensaje listo. También puede escribir directamente a <b>Armando Benítez, +1 469-553-3159</b>.</p>
+    <p>Dos pasos y arrancamos con su perfil de Google y la optimización de su web. En dos semanas tendrá los cimientos listos y la fecha de grabación en su clínica.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="sn">Paso 1</span>
+        <h3>Acepte la propuesta</h3>
+        <p>Un toque y nos llega su aprobación por WhatsApp.</p>
+        <a class="btn btn-sun" href="https://wa.me/14695533159?text=Hola%20Armando%2C%20acepto%20la%20propuesta%20de%20PixelContent%20para%20Cardenas%20International%20Medical%20Center.%20Apruebo%20el%20presupuesto%20de%20inicio%20de%20%241%2C500%20%2860%25%20al%20aprobar%20y%2040%25%20al%20entregar%20la%20Fase%201%29." target="_blank" rel="noopener">Acepto la propuesta</a>
+      </div>
+      <div class="step">
+        <span class="sn">Paso 2</span>
+        <h3>Realice el pago de inicio</h3>
+        <p>60% ($900) para arrancar. El 40% restante ($600) se paga al entregar la Fase 1.</p>
+        <a class="btn btn-pay" href="https://www.paypal.com/ncp/payment/PLB-M8QEGUEGS5RA" target="_blank" rel="noopener">Pagar seguro con PayPal</a>
+      </div>
+    </div>
+    <div class="safe">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="a" d="M16 24l6 6 11-12"/></svg>
+      <p><b>Su pago está protegido.</b> Se procesa a través de PayPal, no directamente con nosotros. Si no cumplimos lo acordado, usted puede abrir una disputa en PayPal y solicitar la devolución de su dinero, según las condiciones de su programa de protección.</p>
+    </div>
+    <p class="alt">También puede escribir directamente a <b>Armando Benítez, +1 469-553-3159</b>.</p>
     <div class="foot"><span>PixelContent · pixelcontent.tech</span><span>Propuesta preparada para Cardenas International Medical Center · Miami Lakes, FL</span></div>
   </div>
 </section>
