@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 41678,
-  "change": -19.553098887776564
+  "price": 43703,
+  "change": -9.027164795578486
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1277.38,
-  "change": -18.83345021736661
+  "price": 1339.12,
+  "change": -11.014196537887145
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 53.92,
-  "change": -17.977062508477022
+  "price": 57.3,
+  "change": -5.906914744369172
  }
 ]
