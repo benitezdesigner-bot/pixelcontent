@@ -2,50 +2,50 @@
  {
   "key": "^GSPC",
   "label": "S&P 500",
-  "price": 7215.36,
-  "change": -0.575
+  "price": 7258.07,
+  "change": 0.014
  },
  {
   "key": "^IXIC",
   "label": "Nasdaq",
-  "price": 23891.666,
-  "change": -0.56
+  "price": 24063.383,
+  "change": 0.155
  },
  {
   "key": "^DJI",
   "label": "Dow Jones",
-  "price": 50517.7,
-  "change": -0.436
+  "price": 50735.17,
+  "change": -0.007
  },
  {
   "key": "^MXX",
   "label": "IPC México",
-  "price": 70966.3,
-  "change": 0.134
+  "price": 71062.25,
+  "change": 0.269
  },
  {
   "key": "GC=F",
   "label": "Gold / Oro",
-  "price": 3803.9,
-  "change": 0.179
+  "price": 3790.2,
+  "change": -0.305
  },
  {
   "key": "CL=F",
   "label": "WTI Oil",
-  "price": 81.71,
-  "change": -0.705
+  "price": 82.52,
+  "change": 0.622
  },
  {
   "key": "EURUSD=X",
   "label": "EUR/USD",
-  "price": 1.0874,
-  "change": 0.0652
+  "price": 1.0873,
+  "change": -0.2066
  },
  {
   "key": "MXN=X",
   "label": "USD/MXN",
-  "price": 19.775,
-  "change": -0.3527
+  "price": 19.774,
+  "change": 0.0557
  },
  {
   "key": "^TNX",
@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 49739,
-  "change": 4.312254502103726
+  "price": 47848,
+  "change": -1.7739909739648292
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1487.14,
-  "change": 3.428101136473506
+  "price": 1462.73,
+  "change": 0.8003720235423151
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 61.34,
-  "change": 2.274440765174133
+  "price": 59.66,
+  "change": -1.9451887925663116
  }
 ]
