@@ -14,7 +14,7 @@
  {
   "key": "^DJI",
   "label": "Dow Jones",
-  "price": 49574.63,
+  "price": 49574.6,
   "change": 1.227
  },
  {
@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 45824,
-  "change": 2.6996303449105357
+  "price": 46888,
+  "change": 5.162453487322327
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1518.58,
-  "change": 5.973141602053852
+  "price": 1556.22,
+  "change": 9.202926844440782
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 57.8,
-  "change": 3.4440119838338688
+  "price": 59.64,
+  "change": 7.590097959567801
  }
 ]
