@@ -38,14 +38,14 @@
  {
   "key": "EURUSD=X",
   "label": "EUR/USD",
-  "price": 1.07,
-  "change": 0.1819
+  "price": 1.0711,
+  "change": 0.1071
  },
  {
   "key": "MXN=X",
   "label": "USD/MXN",
   "price": 19.816,
-  "change": -0.3382
+  "change": 0
  },
  {
   "key": "^TNX",
@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 48958,
-  "change": 4.319786651771148
+  "price": 49627,
+  "change": 3.9933860480482077
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1554.26,
-  "change": 2.598827006245483
+  "price": 1572.28,
+  "change": 1.8577709063176466
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 60.86,
-  "change": 3.5969486730136184
+  "price": 61.65,
+  "change": 3.4857225358190767
  }
 ]
