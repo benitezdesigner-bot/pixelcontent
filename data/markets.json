@@ -32,8 +32,8 @@
  {
   "key": "CL=F",
   "label": "WTI Oil",
-  "price": 80.93,
-  "change": -0.443
+  "price": 80.63,
+  "change": -0.371
  },
  {
   "key": "EURUSD=X",
@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 49624,
-  "change": 0.3838262604839997
+  "price": 49286,
+  "change": -1.1461010339016795
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1582.63,
-  "change": 0.47355226849520904
+  "price": 1577.87,
+  "change": -0.6342996185285844
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 60.37,
-  "change": -1.1072108076250444
+  "price": 59.99,
+  "change": -2.1989852554652396
  }
 ]
