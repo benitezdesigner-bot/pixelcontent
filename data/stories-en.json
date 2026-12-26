@@ -1,5 +1,709 @@
 [
  {
+  "id": "8a2f18fbdbb1",
+  "lang": "en",
+  "cat": "world",
+  "source": "The Guardian",
+  "title": "At least 14 die in retirement home fire in Brazil",
+  "excerpt": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina…",
+  "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+  "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=700&quality=85&auto=format&fit=max&s=258b278921ec37bc2aec35ed465e1dec",
+  "date": "2026-12-26T05:27:33.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": 11.92,
+  "cluster": "8a2f18fbdbb1"
+ },
+ {
+  "id": "9b05422579fd",
+  "lang": "en",
+  "cat": "world",
+  "source": "The Guardian",
+  "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+  "excerpt": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor…",
+  "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+  "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=700&quality=85&auto=format&fit=max&s=a05b12b9fc6dc241e1f092bda5a30e46",
+  "date": "2026-12-26T05:10:34.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 4,
+  "score": 17.83,
+  "cluster": "d641aa3fbebd"
+ },
+ {
+  "id": "1919b99bbe6e",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+  "excerpt": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798261251.jpg?resize=1920%2C1080&quality=80",
+  "date": "2026-12-26T05:01:44.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 10.28,
+  "cluster": "1919b99bbe6e"
+ },
+ {
+  "id": "0dea6699fe09",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Digital Trends",
+  "title": "Best Laptops of 2026: We tested a bunch and picked a winner at every budget",
+  "excerpt": "The best laptops of 2026, tested by Digital Trends: top picks from Apple, Dell, Asus and Microsoft for every budget, from ultrabooks to gaming and pro machines.",
+  "link": "https://www.digitaltrends.com/computing/best-laptops-of-2026/",
+  "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/best-laptop-del-scaled.jpg?resize=440%2C292&ssl=1",
+  "date": "2026-12-26T05:01:27.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": -0.22,
+  "cluster": "0dea6699fe09"
+ },
+ {
+  "id": "e1f2bdef4a94",
+  "lang": "en",
+  "cat": "world",
+  "source": "The New York Times",
+  "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+  "excerpt": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+  "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+  "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
+  "date": "2026-12-26T05:01:08.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.990Z",
+  "coverage": 1,
+  "score": 8.78,
+  "cluster": "e1f2bdef4a94"
+ },
+ {
+  "id": "d641aa3fbebd",
+  "lang": "en",
+  "cat": "world",
+  "source": "BBC News",
+  "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+  "excerpt": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+  "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+  "date": "2026-12-26T04:59:12.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-25T23:53:22.768Z",
+  "coverage": 5,
+  "score": 22.27,
+  "cluster": "d641aa3fbebd"
+ },
+ {
+  "id": "12000f9ddf91",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+  "excerpt": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=1920%2C1440",
+  "date": "2026-12-26T04:53:51.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.74,
+  "cluster": "12000f9ddf91"
+ },
+ {
+  "id": "025c890f16f7",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Interesting Engineering",
+  "title": "SpaceX granted US patent for laser links that transfer phone data between satellites",
+  "excerpt": "SpaceX has been granted a new U.S. patent that allows one satellite to relay traffic...",
+  "link": "https://interestingengineering.com/innovation/spacex-us-patent-laser-phone-data-transfer",
+  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/spacex-starlink-satellite.jpg",
+  "date": "2026-12-26T04:34:59.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.63,
+  "cluster": "025c890f16f7"
+ },
+ {
+  "id": "e12790385667",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+  "excerpt": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-05-15T224437Z_99663994_RC2AZ0APH2X0_RTRMADP_3_NEW-ZEALAND-FIRE-HOSTEL-1798255984.jpg?resize=1920%2C1440",
+  "date": "2026-12-26T04:19:01.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.54,
+  "cluster": "e12790385667"
+ },
+ {
+  "id": "5ffb85589332",
+  "lang": "en",
+  "cat": "politics",
+  "source": "The New York Times",
+  "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+  "excerpt": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+  "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
+  "date": "2026-12-26T04:12:17.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-25T19:44:55.212Z",
+  "coverage": 1,
+  "score": 10.01,
+  "cluster": "5ffb85589332"
+ },
+ {
+  "id": "7c3245f7ba1b",
+  "lang": "en",
+  "cat": "world",
+  "source": "The Guardian",
+  "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+  "excerpt": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email, free app or daily news podcast Millions of Australians are bracing for more severe…",
+  "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+  "image": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=700&quality=85&auto=format&fit=max&s=4017615cb21ecaf25cc8307f914ad26e",
+  "date": "2026-12-26T04:12:09.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.5,
+  "cluster": "7c3245f7ba1b"
+ },
+ {
+  "id": "d20fa20b08c1",
+  "lang": "en",
+  "cat": "politics",
+  "source": "The Hill",
+  "title": "US Navy warship spotted off the coast of Cuba",
+  "excerpt": "A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military operation could commence against the country in the coming days. A social video verified by Reuters was captured…",
+  "link": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+  "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
+  "date": "2026-12-26T04:09:33.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": 12.99,
+  "cluster": "d20fa20b08c1"
+ },
+ {
+  "id": "9abb1543d51a",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "New Atlas",
+  "title": "Million-dollar pickup truck blends luxury with ballistic armor",
+  "excerpt": "If you happen to find yourself in the crosshairs of hitmen and paramilitary forces more and more frequently these days, it might be worth considering a secure option for road transport. That's where the Condor T comes in. Continue Reading Category:…",
+  "link": "https://newatlas.com/automotive/alpine-armoring-condort-pickup-truck/",
+  "image": "https://assets.newatlas.com/dims4/default/0dc442b/2147483647/strip/true/crop/1300x868+0+0/resize/1300x868!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F57%2F03%2F943bf7a642748e71e692b70b6f0e%2Falpine-armorings-beefy-condor-t-will-cost-you-close-to-a-million-dollars.jpg",
+  "date": "2026-12-26T04:03:00.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 9.95,
+  "cluster": "9abb1543d51a"
+ },
+ {
+  "id": "08c70ffc0595",
+  "lang": "en",
+  "cat": "markets",
+  "source": "Investing.com",
+  "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+  "excerpt": "",
+  "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg",
+  "date": "2026-12-26T03:54:36.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.990Z",
+  "coverage": 1,
+  "score": 9.91,
+  "cluster": "08c70ffc0595"
+ },
+ {
+  "id": "4acb3f8bf05b",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "MahamaCares: After US aid cuts, Ghana looks within",
+  "excerpt": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2050-1798116182.jpg?resize=1920%2C1440",
+  "date": "2026-12-26T03:54:11.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.4,
+  "cluster": "4acb3f8bf05b"
+ },
+ {
+  "id": "3ac1da453b68",
+  "lang": "en",
+  "cat": "world",
+  "source": "BBC News",
+  "title": "Rescuers search for survivors after deadly Ecuador landslides",
+  "excerpt": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+  "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+  "date": "2026-12-26T03:50:18.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": 11.38,
+  "cluster": "eebaf5a24a20"
+ },
+ {
+  "id": "f141eab9bb2c",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+  "excerpt": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798256357.jpg?resize=1200%2C675",
+  "date": "2026-12-26T03:39:42.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.32,
+  "cluster": "f141eab9bb2c"
+ },
+ {
+  "id": "eebaf5a24a20",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+  "excerpt": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f0aedd6c3-1798245101.jpg?resize=1920%2C1440",
+  "date": "2026-12-26T03:31:11.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 3,
+  "score": 14.28,
+  "cluster": "eebaf5a24a20"
+ },
+ {
+  "id": "7c9be765fcdb",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+  "excerpt": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798255756.jpg?resize=1200%2C675",
+  "date": "2026-12-26T03:30:33.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.27,
+  "cluster": "7c9be765fcdb"
+ },
+ {
+  "id": "f1eb400db1d4",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Gizmodo",
+  "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
+  "excerpt": "An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclear test from space.",
+  "link": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+  "image": "https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg",
+  "date": "2026-12-26T03:29:07.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 9.77,
+  "cluster": "f1eb400db1d4"
+ },
+ {
+  "id": "fae2fb28e99a",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+  "excerpt": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798255583.jpg?resize=1920%2C1080&quality=80",
+  "date": "2026-12-26T03:26:31.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 4,
+  "score": 17.25,
+  "cluster": "d641aa3fbebd"
+ },
+ {
+  "id": "af27f68db449",
+  "lang": "en",
+  "cat": "world",
+  "source": "The New York Times",
+  "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+  "excerpt": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+  "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
+  "date": "2026-12-26T02:52:16.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 4,
+  "score": 18.56,
+  "cluster": "d641aa3fbebd"
+ },
+ {
+  "id": "8e6908e3bc31",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Families in DR Congo grieve over Christmas after deadly floods",
+  "excerpt": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798253267.jpg?resize=1920%2C1080&quality=80",
+  "date": "2026-12-26T02:48:15.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": 11.04,
+  "cluster": "8e6908e3bc31"
+ },
+ {
+  "id": "68f276d9986d",
+  "lang": "en",
+  "cat": "world",
+  "source": "BBC News",
+  "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+  "excerpt": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+  "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
+  "date": "2026-12-26T02:46:24.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": 11.03,
+  "cluster": "68f276d9986d"
+ },
+ {
+  "id": "8bf3d36f3186",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Yanko Design",
+  "title": "5 Best Everyday Carry Upgrades for 2027",
+  "excerpt": "5 Best Everyday Carry Upgrades for 2027 A power bank can be small enough to carry and still be annoying to use. If it leaves a cable dangling from your phone while...",
+  "link": "https://www.yankodesign.com/2026/12/25/5-best-everyday-carry-upgrades-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-everyday-carry-upgrades-for-2027",
+  "image": "https://www.yankodesign.com/images/design_news/2026/03/a-6mm-power-bank-xiaomi-built-one-thinner-than-any-phone/mi-01.jpg",
+  "date": "2026-12-26T02:45:15.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": -3.98,
+  "cluster": "8bf3d36f3186"
+ },
+ {
+  "id": "619620414d99",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "US warship spotted off Cuban coast as fears of strike grow",
+  "excerpt": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
+  "date": "2026-12-26T02:38:16.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": 12.48,
+  "cluster": "d20fa20b08c1"
+ },
+ {
+  "id": "71231d760a82",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Interesting Engineering",
+  "title": "China’s GAC cracks 60Ah solid-state battery production, abandons 2026 EV trial target",
+  "excerpt": "China’s GAC Group has achieved continuous production of all-solid-state pouch cells exceeding 60Ah. The milestone...",
+  "link": "https://interestingengineering.com/energy/china-gac-60-ah-solid-state-battery-ev",
+  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/GAC-magazine-battery.jpg",
+  "date": "2026-12-26T02:26:08.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 9.42,
+  "cluster": "71231d760a82"
+ },
+ {
+  "id": "50e1ad26ed45",
+  "lang": "en",
+  "cat": "world",
+  "source": "The Guardian",
+  "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+  "excerpt": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s…",
+  "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+  "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=fb843914f750d54cfe3148aecf25bfd3",
+  "date": "2026-12-26T02:14:08.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 9.35,
+  "cluster": "50e1ad26ed45"
+ },
+ {
+  "id": "402ee46b3a3a",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Gizmodo",
+  "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
+  "excerpt": "Are we in for more trade war in 2027?",
+  "link": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
+  "image": "https://gizmodo.com/app/uploads/2026/09/trump-talking-to-xi-jinping-1280x853.jpg",
+  "date": "2026-12-26T02:01:43.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 7,
+  "score": 30.28,
+  "cluster": "402ee46b3a3a"
+ },
+ {
+  "id": "2376fabc067f",
+  "lang": "en",
+  "cat": "politics",
+  "source": "The Hill",
+  "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+  "excerpt": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular…",
+  "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+  "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP25322523575600-e1795611350178.jpg?w=900",
+  "date": "2026-12-26T01:50:22.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 9.22,
+  "cluster": "2376fabc067f"
+ },
+ {
+  "id": "1237246028a9",
+  "lang": "en",
+  "cat": "politics",
+  "source": "The New York Times",
+  "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
+  "excerpt": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
+  "link": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+  "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg",
+  "date": "2026-12-26T01:38:13.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-24T17:12:34.630Z",
+  "coverage": 1,
+  "score": 7.65,
+  "cluster": "1237246028a9"
+ },
+ {
+  "id": "b0d6380f6d33",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+  "excerpt": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f04bdb43a-1798243517.jpg?resize=1920%2C1440",
+  "date": "2026-12-26T01:27:27.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 5,
+  "score": 21.09,
+  "cluster": "d641aa3fbebd"
+ },
+ {
+  "id": "6e6bfcb6fc27",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Israeli military officer tells class to shoot four-year-old children",
+  "excerpt": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798247282.jpg?resize=1920%2C1080&quality=80",
+  "date": "2026-12-26T01:08:32.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.98,
+  "cluster": "6e6bfcb6fc27"
+ },
+ {
+  "id": "f7e1aae69e66",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Iranians mark Christmas amid war and economic hardship",
+  "excerpt": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798246804.jpg?resize=1620%2C1080&quality=80",
+  "date": "2026-12-26T01:01:03.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 10.44,
+  "cluster": "f7e1aae69e66"
+ },
+ {
+  "id": "7c1096aa9dbb",
+  "lang": "en",
+  "cat": "politics",
+  "source": "The Hill",
+  "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
+  "excerpt": "Director of National Intelligence Jay Clayton said Friday the federal government would step in to address crime in New York if the city does not bring it under control, a threat of federal intervention after the fatal beating of a man in a subway…",
+  "link": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
+  "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/6b03309c0206d3.98680100-e1798244710391.jpeg?w=900",
+  "date": "2026-12-26T00:42:49.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 2,
+  "score": 11.84,
+  "cluster": "7c1096aa9dbb"
+ },
+ {
+  "id": "020d68492423",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Yanko Design",
+  "title": "JFK Airport’s Art Canopy Brings the Sky Inside Without a Window Seat",
+  "excerpt": "JFK Airport’s Art Canopy Brings the Sky Inside Without a Window Seat At an airport, looking up usually has a purpose. You’re checking a departure board, following a sign or trying to figure out which line leads...",
+  "link": "https://www.yankodesign.com/2026/12/25/jfk-airports-art-canopy-brings-the-sky-inside-without-a-window-seat/?utm_source=rss&utm_medium=rss&utm_campaign=jfk-airports-art-canopy-brings-the-sky-inside-without-a-window-seat",
+  "image": "https://www.yankodesign.com/images/design_news/2026/12/jfk-airports-art-canopy-brings-the-sky-inside-without-a-window-seat/blue-skies-01.jpg",
+  "date": "2026-12-26T00:30:01.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.77,
+  "cluster": "020d68492423"
+ },
+ {
+  "id": "5d8ab5d3c976",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+  "excerpt": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798245789.jpg?resize=1920%2C1080&quality=80",
+  "date": "2026-12-26T00:28:49.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 7.26,
+  "cluster": "5d8ab5d3c976"
+ },
+ {
+  "id": "2e5332a21a5f",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "Interesting Engineering",
+  "title": "Satellite image suggests China’s 70,000-ton carrier is half way out of dry dock",
+  "excerpt": "After a year of extensive maintenance, China’s second aircraft carrier has reportedly left dry dock....",
+  "link": "https://interestingengineering.com/military/china-shandong-aircraft-carrier-dry-dock-release",
+  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/shandong-aircraft-carrier.jpg",
+  "date": "2026-12-26T00:27:46.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.76,
+  "cluster": "2e5332a21a5f"
+ },
+ {
+  "id": "c24f852e7c29",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "King Charles warns of technology’s potential for harm in Christmas message",
+  "excerpt": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798244334.jpg?resize=1920%2C1080&quality=80",
+  "date": "2026-12-26T00:19:26.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 4,
+  "score": 17.71,
+  "cluster": "fe22329a900c"
+ },
+ {
+  "id": "5e24872e1382",
+  "lang": "en",
+  "cat": "markets",
+  "source": "Investing.com",
+  "title": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
+  "excerpt": "",
+  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEIB10GN_L.jpg",
+  "date": "2026-12-26T00:04:43.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-25T13:33:58.513Z",
+  "coverage": 2,
+  "score": 13.13,
+  "cluster": "5e24872e1382"
+ },
+ {
+  "id": "f94e69b8fe0a",
+  "lang": "en",
+  "cat": "gadgets",
+  "source": "New Atlas",
+  "title": "Pill to treat radioactive poisoning passes first human trial",
+  "excerpt": "In September 1987, a piece of discarded medical equipment in the Brazilian city of Goiânia was dismantled, resulting in more than 100,000 people being screened for radioactive contamination. Continue Reading Category: Cancer, Illnesses and…",
+  "link": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial/",
+  "image": "https://assets.newatlas.com/dims4/default/10d90c3/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F53%2F25%2F706a53d449a492de6ebcc2613996%2Fhopo-14-chelation.jpg",
+  "date": "2026-12-26T00:03:00.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 7.12,
+  "cluster": "f94e69b8fe0a"
+ },
+ {
+  "id": "69b0e69039f4",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+  "excerpt": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
+  "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ade3780b7-1796922935.jpg?resize=1920%2C1440",
+  "date": "2026-12-26T00:00:00.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 10.1,
+  "cluster": "69b0e69039f4"
+ },
+ {
+  "id": "1b39e0b40a45",
+  "lang": "en",
+  "cat": "world",
+  "source": "The New York Times",
+  "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+  "excerpt": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+  "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+  "date": "2026-12-25T23:55:27.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-25T23:53:22.768Z",
+  "coverage": 3,
+  "score": 13.08,
+  "cluster": "1b39e0b40a45"
+ },
+ {
+  "id": "d391e17cc2de",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "Pro-unification parties agree to form Northern Cyprus government",
+  "excerpt": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+  "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2eeed18b38-1798237905.jpg?resize=1920%2C1440",
+  "date": "2026-12-25T23:50:58.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 7.05,
+  "cluster": "d391e17cc2de"
+ },
+ {
   "id": "975a45bdb245",
   "lang": "en",
   "cat": "tech",
@@ -12,8 +716,24 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.95,
+  "score": 7.02,
   "cluster": "975a45bdb245"
+ },
+ {
+  "id": "ca1fb3e0bf46",
+  "lang": "en",
+  "cat": "world",
+  "source": "Al Jazeera",
+  "title": "AI Disaster Deadlines",
+  "excerpt": "Four powerful people put a date on an AI disaster, all within two weeks.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798241469.jpg?resize=1920%2C1080&quality=80",
+  "date": "2026-12-25T23:31:32.000Z",
+  "noDate": false,
+  "firstSeen": "2026-12-26T05:41:18.991Z",
+  "coverage": 1,
+  "score": 8.45,
+  "cluster": "ca1fb3e0bf46"
  },
  {
   "id": "031a16893191",
@@ -28,7 +748,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.87,
+  "score": 6.94,
   "cluster": "031a16893191"
  },
  {
@@ -44,24 +764,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 10.35,
+  "score": 8.41,
   "cluster": "a8120882957d"
- },
- {
-  "id": "d641aa3fbebd",
-  "lang": "en",
-  "cat": "world",
-  "source": "BBC News",
-  "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-  "excerpt": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-  "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-  "date": "2026-12-25T23:21:36.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-25T23:53:22.768Z",
-  "coverage": 1,
-  "score": 10.32,
-  "cluster": "d641aa3fbebd"
  },
  {
   "id": "daed528242f2",
@@ -76,7 +780,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 4,
-  "score": 17.82,
+  "score": 15.88,
   "cluster": "daed528242f2"
  },
  {
@@ -92,24 +796,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.75,
+  "score": 6.82,
   "cluster": "d5b5aa4164e9"
- },
- {
-  "id": "5ffb85589332",
-  "lang": "en",
-  "cat": "politics",
-  "source": "The New York Times",
-  "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-  "excerpt": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-  "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
-  "date": "2026-12-25T22:59:39.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-25T19:44:55.212Z",
-  "coverage": 1,
-  "score": 10.2,
-  "cluster": "5ffb85589332"
  },
  {
   "id": "35cbd12e868a",
@@ -124,7 +812,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 8.68,
+  "score": 6.75,
   "cluster": "35cbd12e868a"
  },
  {
@@ -140,7 +828,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 4,
-  "score": 20.68,
+  "score": 18.74,
   "cluster": "1f29498ab381"
  },
  {
@@ -156,24 +844,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 10.17,
+  "score": 8.24,
   "cluster": "eb393d98b84b"
- },
- {
-  "id": "1b39e0b40a45",
-  "lang": "en",
-  "cat": "world",
-  "source": "The New York Times",
-  "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-  "excerpt": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
-  "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
-  "date": "2026-12-25T22:45:40.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-25T23:53:22.768Z",
-  "coverage": 3,
-  "score": 14.62,
-  "cluster": "1b39e0b40a45"
  },
  {
   "id": "e2681e2ac497",
@@ -188,7 +860,7 @@
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 1,
-  "score": 10.04,
+  "score": 8.11,
   "cluster": "e2681e2ac497"
  },
  {
@@ -203,8 +875,8 @@
   "date": "2026-12-25T22:14:02.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
-  "coverage": 3,
-  "score": 14.45,
+  "coverage": 2,
+  "score": 9.52,
   "cluster": "23549bd184cc"
  },
  {
@@ -220,7 +892,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 12.95,
+  "score": 11.01,
   "cluster": "55c36fb3eabb"
  },
  {
@@ -236,7 +908,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.41,
+  "score": 6.47,
   "cluster": "41c750cc6e7b"
  },
  {
@@ -252,7 +924,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.36,
+  "score": 6.43,
   "cluster": "8906dbfcf399"
  },
  {
@@ -268,7 +940,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.34,
+  "score": 6.41,
   "cluster": "73a683535cfd"
  },
  {
@@ -283,9 +955,9 @@
   "date": "2026-12-25T21:54:32.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
-  "coverage": 1,
-  "score": 11.34,
-  "cluster": "dc30a24d099c"
+  "coverage": 2,
+  "score": 12.41,
+  "cluster": "d641aa3fbebd"
  },
  {
   "id": "39d7a5d8a94a",
@@ -300,7 +972,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 9.82,
+  "score": 7.89,
   "cluster": "39d7a5d8a94a"
  },
  {
@@ -316,7 +988,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 2,
-  "score": 11.29,
+  "score": 9.36,
   "cluster": "4b20c2ce704c"
  },
  {
@@ -332,7 +1004,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 11.15,
+  "score": 9.22,
   "cluster": "ab6a05e454f0"
  },
  {
@@ -348,7 +1020,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 11.13,
+  "score": 9.2,
   "cluster": "d6ea28ace046"
  },
  {
@@ -363,8 +1035,8 @@
   "date": "2026-12-25T21:15:05.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
-  "coverage": 4,
-  "score": 17.12,
+  "coverage": 3,
+  "score": 12.19,
   "cluster": "99a62b64b2bd"
  },
  {
@@ -380,7 +1052,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.07,
+  "score": 6.14,
   "cluster": "f36cdfbe5457"
  },
  {
@@ -395,9 +1067,9 @@
   "date": "2026-12-25T21:00:20.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 6,
-  "score": 27.54,
-  "cluster": "f5801132dcba"
+  "coverage": 7,
+  "score": 28.61,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "e8e945db2eeb",
@@ -412,7 +1084,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.04,
+  "score": 6.1,
   "cluster": "e8e945db2eeb"
  },
  {
@@ -428,7 +1100,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 8.02,
+  "score": 6.08,
   "cluster": "505909ddfd9d"
  },
  {
@@ -444,7 +1116,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 7.99,
+  "score": 6.06,
   "cluster": "398bbaf5fc6d"
  },
  {
@@ -460,7 +1132,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 3,
-  "score": 16.87,
+  "score": 14.94,
   "cluster": "af7d21ae5506"
  },
  {
@@ -476,7 +1148,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 9.35,
+  "score": 7.42,
   "cluster": "5300fde65199"
  },
  {
@@ -488,11 +1160,11 @@
   "excerpt": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
   "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
-  "date": "2026-12-25T20:18:49.000Z",
+  "date": "2026-12-25T20:18:50.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 10.81,
+  "score": 8.88,
   "cluster": "463d4e323df9"
  },
  {
@@ -508,7 +1180,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 7.81,
+  "score": 5.87,
   "cluster": "34b2e37cd4f1"
  },
  {
@@ -524,7 +1196,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 2,
-  "score": 10.79,
+  "score": 8.86,
   "cluster": "b7755cc4be5d"
  },
  {
@@ -540,7 +1212,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 12.27,
+  "score": 10.34,
   "cluster": "123cf9b62dcf"
  },
  {
@@ -556,7 +1228,7 @@
   "noDate": false,
   "firstSeen": "2026-12-22T15:47:49.813Z",
   "coverage": 1,
-  "score": 7.77,
+  "score": 5.84,
   "cluster": "94c96951ca3f"
  },
  {
@@ -572,7 +1244,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 2,
-  "score": 10.71,
+  "score": 8.77,
   "cluster": "a739f01ddcd2"
  },
  {
@@ -588,24 +1260,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 2,
-  "score": 10.7,
+  "score": 8.76,
   "cluster": "3f3f442a7b12"
- },
- {
-  "id": "5e24872e1382",
-  "lang": "en",
-  "cat": "markets",
-  "source": "Investing.com",
-  "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
-  "excerpt": "",
-  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEIB10GN_L.jpg",
-  "date": "2026-12-25T19:46:21.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-25T13:33:58.513Z",
-  "coverage": 2,
-  "score": 13.63,
-  "cluster": "5e24872e1382"
  },
  {
   "id": "b2c89b610a0d",
@@ -620,7 +1276,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 7.62,
+  "score": 5.69,
   "cluster": "b2c89b610a0d"
  },
  {
@@ -636,7 +1292,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 10.52,
+  "score": 8.59,
   "cluster": "52a9c15736a0"
  },
  {
@@ -651,8 +1307,8 @@
   "date": "2026-12-25T19:26:08.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
-  "coverage": 2,
-  "score": 12.02,
+  "coverage": 3,
+  "score": 13.08,
   "cluster": "fe22329a900c"
  },
  {
@@ -668,7 +1324,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 7.47,
+  "score": 5.54,
   "cluster": "b14fa927385f"
  },
  {
@@ -683,9 +1339,9 @@
   "date": "2026-12-25T19:15:44.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
-  "coverage": 1,
-  "score": 8.96,
-  "cluster": "d8c76909982c"
+  "coverage": 2,
+  "score": 10.02,
+  "cluster": "d641aa3fbebd"
  },
  {
   "id": "e28771fed36a",
@@ -700,7 +1356,7 @@
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 1,
-  "score": 7.45,
+  "score": 5.52,
   "cluster": "e28771fed36a"
  },
  {
@@ -716,7 +1372,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.94,
+  "score": 7.01,
   "cluster": "5148e8726ec2"
  },
  {
@@ -732,7 +1388,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 11.93,
+  "score": 9.99,
   "cluster": "a3457cccbee1"
  },
  {
@@ -748,7 +1404,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 10.41,
+  "score": 8.48,
   "cluster": "5625af99ba99"
  },
  {
@@ -764,7 +1420,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 10.4,
+  "score": 8.46,
   "cluster": "ae3ae049db1e"
  },
  {
@@ -780,7 +1436,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 7.37,
+  "score": 5.44,
   "cluster": "81942282ab0c"
  },
  {
@@ -796,7 +1452,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 1,
-  "score": 8.79,
+  "score": 6.86,
   "cluster": "5d80938c32c6"
  },
  {
@@ -812,8 +1468,8 @@
   "noDate": false,
   "firstSeen": "2026-12-22T06:35:23.857Z",
   "coverage": 2,
-  "score": 10.22,
-  "cluster": "5c6b83960a8a"
+  "score": 8.29,
+  "cluster": "1e9e47fb6b07"
  },
  {
   "id": "be1636ca8d5b",
@@ -828,7 +1484,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 1,
-  "score": 7.17,
+  "score": 5.23,
   "cluster": "be1636ca8d5b"
  },
  {
@@ -844,7 +1500,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 7.15,
+  "score": 5.22,
   "cluster": "2577b2c35e85"
  },
  {
@@ -860,7 +1516,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 1,
-  "score": 10.14,
+  "score": 8.21,
   "cluster": "3b7820a6775e"
  },
  {
@@ -876,7 +1532,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": -1.88,
+  "score": -3.81,
   "cluster": "0edd68bf1b00"
  },
  {
@@ -892,7 +1548,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.6,
+  "score": 6.67,
   "cluster": "7fc1f6afe6ea"
  },
  {
@@ -908,7 +1564,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 7.05,
+  "score": 5.12,
   "cluster": "c9826620010c"
  },
  {
@@ -924,7 +1580,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.54,
+  "score": 6.61,
   "cluster": "79cfbace0a8a"
  },
  {
@@ -940,7 +1596,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.54,
+  "score": 6.6,
   "cluster": "4d8925054fa3"
  },
  {
@@ -956,7 +1612,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.54,
+  "score": 6.6,
   "cluster": "bc08831f50c2"
  },
  {
@@ -972,7 +1628,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.54,
+  "score": 6.6,
   "cluster": "7ca0e1693a03"
  },
  {
@@ -988,7 +1644,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 2,
-  "score": 10.02,
+  "score": 8.09,
   "cluster": "1b39e0b40a45"
  },
  {
@@ -1004,7 +1660,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 1,
-  "score": 6.99,
+  "score": 5.06,
   "cluster": "c31017e66d7b"
  },
  {
@@ -1020,7 +1676,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.47,
+  "score": 6.54,
   "cluster": "a60103c46130"
  },
  {
@@ -1036,7 +1692,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 5,
-  "score": 21.97,
+  "score": 20.03,
   "cluster": "1f29498ab381"
  },
  {
@@ -1052,7 +1708,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.45,
+  "score": 6.52,
   "cluster": "6191c4d1291f"
  },
  {
@@ -1068,7 +1724,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 3,
-  "score": 12.93,
+  "score": 11,
   "cluster": "99a62b64b2bd"
  },
  {
@@ -1084,7 +1740,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.4,
+  "score": 6.47,
   "cluster": "bc18ce542559"
  },
  {
@@ -1100,7 +1756,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.7,
+  "score": 4.77,
   "cluster": "8c7289dacee4"
  },
  {
@@ -1116,7 +1772,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 9.65,
+  "score": 7.71,
   "cluster": "efb422040b9b"
  },
  {
@@ -1132,7 +1788,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.11,
+  "score": 6.18,
   "cluster": "c4c2d853a0b3"
  },
  {
@@ -1148,7 +1804,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.59,
+  "score": 4.66,
   "cluster": "e93c7daf002c"
  },
  {
@@ -1164,7 +1820,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 9.57,
+  "score": 7.64,
   "cluster": "0f9d4d0d1097"
  },
  {
@@ -1180,7 +1836,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.57,
+  "score": 4.64,
   "cluster": "9cc88b339588"
  },
  {
@@ -1196,7 +1852,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.52,
+  "score": 4.59,
   "cluster": "0ccb83bf1b49"
  },
  {
@@ -1212,7 +1868,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 3,
-  "score": 13.93,
+  "score": 11.99,
   "cluster": "5091478ee0d2"
  },
  {
@@ -1228,7 +1884,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 5,
-  "score": 19.92,
+  "score": 17.99,
   "cluster": "bf0430179b98"
  },
  {
@@ -1244,7 +1900,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 3,
-  "score": 13.92,
+  "score": 11.99,
   "cluster": "5091478ee0d2"
  },
  {
@@ -1259,9 +1915,9 @@
   "date": "2026-12-25T16:04:58.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
-  "coverage": 2,
-  "score": 12.4,
-  "cluster": "5e24872e1382"
+  "coverage": 1,
+  "score": 7.46,
+  "cluster": "9ed6dc468b94"
  },
  {
   "id": "66d2ce1e049f",
@@ -1276,7 +1932,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 9.39,
+  "score": 7.45,
   "cluster": "66d2ce1e049f"
  },
  {
@@ -1292,7 +1948,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 9.38,
+  "score": 7.45,
   "cluster": "29d1d3959ada"
  },
  {
@@ -1308,7 +1964,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 7.88,
+  "score": 5.94,
   "cluster": "88156349021b"
  },
  {
@@ -1324,7 +1980,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.37,
+  "score": 4.44,
   "cluster": "478a3dc1d0cb"
  },
  {
@@ -1340,7 +1996,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 10.84,
+  "score": 8.91,
   "cluster": "eecdeada6c54"
  },
  {
@@ -1356,7 +2012,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.32,
+  "score": 4.38,
   "cluster": "625302990c7c"
  },
  {
@@ -1372,7 +2028,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.29,
+  "score": 4.35,
   "cluster": "e5f56fa3b2ca"
  },
  {
@@ -1388,7 +2044,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.23,
+  "score": 4.3,
   "cluster": "effe6074d9ab"
  },
  {
@@ -1404,7 +2060,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 7.73,
+  "score": 5.8,
   "cluster": "9e17032bf9ae"
  },
  {
@@ -1420,7 +2076,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 9.2,
+  "score": 7.27,
   "cluster": "dfe300fa84b6"
  },
  {
@@ -1436,7 +2092,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 9.16,
+  "score": 7.22,
   "cluster": "9b125b38310a"
  },
  {
@@ -1452,7 +2108,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 1,
-  "score": 6.1,
+  "score": 4.17,
   "cluster": "b2a828b9c756"
  },
  {
@@ -1468,7 +2124,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 7,
-  "score": 25.6,
+  "score": 23.67,
   "cluster": "bf8cdc4c2063"
  },
  {
@@ -1483,8 +2139,8 @@
   "date": "2026-12-25T15:10:36.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
-  "coverage": 2,
-  "score": 12.1,
+  "coverage": 5,
+  "score": 19.16,
   "cluster": "fe22329a900c"
  },
  {
@@ -1500,7 +2156,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 7.59,
+  "score": 5.66,
   "cluster": "dc44051d643d"
  },
  {
@@ -1516,7 +2172,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 4,
-  "score": 18.09,
+  "score": 16.16,
   "cluster": "1f29498ab381"
  },
  {
@@ -1531,9 +2187,9 @@
   "date": "2026-12-25T15:02:20.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
-  "coverage": 5,
-  "score": 21.05,
-  "cluster": "56be1ab1f420"
+  "coverage": 8,
+  "score": 25.12,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "6cf822508ef1",
@@ -1548,7 +2204,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.04,
+  "score": 4.1,
   "cluster": "6cf822508ef1"
  },
  {
@@ -1564,7 +2220,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 6.03,
+  "score": 4.1,
   "cluster": "909519cafa94"
  },
  {
@@ -1580,7 +2236,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 12.03,
+  "score": 10.09,
   "cluster": "5091478ee0d2"
  },
  {
@@ -1596,7 +2252,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 9.01,
+  "score": 7.08,
   "cluster": "c3d252ea22ac"
  },
  {
@@ -1612,7 +2268,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 8.91,
+  "score": 6.97,
   "cluster": "847123e1ac14"
  },
  {
@@ -1628,7 +2284,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 8.87,
+  "score": 6.94,
   "cluster": "5274900c071d"
  },
  {
@@ -1644,7 +2300,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 4,
-  "score": 16.37,
+  "score": 14.43,
   "cluster": "5091478ee0d2"
  },
  {
@@ -1660,7 +2316,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 1,
-  "score": 7.36,
+  "score": 5.43,
   "cluster": "519d26c22706"
  },
  {
@@ -1676,7 +2332,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 5.82,
+  "score": 3.88,
   "cluster": "3d47ee61cef1"
  },
  {
@@ -1692,7 +2348,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 5.81,
+  "score": 3.88,
   "cluster": "e01c7d57a31f"
  },
  {
@@ -1708,7 +2364,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 1,
-  "score": 5.79,
+  "score": 3.85,
   "cluster": "71ed7a5d444d"
  },
  {
@@ -1724,7 +2380,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": -4.72,
+  "score": -6.65,
   "cluster": "fc09b27f27e2"
  },
  {
@@ -1740,7 +2396,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 5.73,
+  "score": 3.8,
   "cluster": "a0464fcf93c8"
  },
  {
@@ -1756,8 +2412,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
-  "score": 11.71,
-  "cluster": "56be1ab1f420"
+  "score": 9.78,
+  "cluster": "6b2f25790700"
  },
  {
   "id": "f6d267c7dd09",
@@ -1772,7 +2428,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 3,
-  "score": 13.21,
+  "score": 11.28,
   "cluster": "f6d267c7dd09"
  },
  {
@@ -1788,7 +2444,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 5.71,
+  "score": 3.78,
   "cluster": "5222a687eb1b"
  },
  {
@@ -1803,8 +2459,8 @@
   "date": "2026-12-25T14:00:54.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
-  "coverage": 2,
-  "score": 10.21,
+  "coverage": 1,
+  "score": 5.28,
   "cluster": "0a5aa0f3968b"
  },
  {
@@ -1820,7 +2476,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 5.71,
+  "score": 3.77,
   "cluster": "1734b0997c3c"
  },
  {
@@ -1836,7 +2492,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 5.7,
+  "score": 3.77,
   "cluster": "95b630af54ef"
  },
  {
@@ -1852,7 +2508,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 8.7,
+  "score": 6.77,
   "cluster": "8de06dc4ba0d"
  },
  {
@@ -1868,7 +2524,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 10.2,
+  "score": 8.27,
   "cluster": "a89983415ee8"
  },
  {
@@ -1883,7 +2539,7 @@
   "date": "2026-12-25T13:33:38.000Z",
   "firstSeen": "2026-11-22T15:37:45.297Z",
   "coverage": 1,
-  "score": 7.06,
+  "score": 5.12,
   "noDate": false,
   "cluster": "b431ea497743"
  },
@@ -1900,7 +2556,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 1,
-  "score": 5.55,
+  "score": 3.61,
   "cluster": "67097f57a6b9"
  },
  {
@@ -1916,7 +2572,7 @@
   "noDate": false,
   "firstSeen": "2026-12-23T11:23:19.846Z",
   "coverage": 1,
-  "score": 7.04,
+  "score": 5.1,
   "cluster": "0463b609f759"
  },
  {
@@ -1932,7 +2588,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.54,
+  "score": 3.6,
   "cluster": "9585bd629f42"
  },
  {
@@ -1948,8 +2604,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 7.5,
-  "cluster": "c41e2006d527"
+  "score": 5.57,
+  "cluster": "1ae2b6b8a99d"
  },
  {
   "id": "bdc5460fe5b1",
@@ -1964,8 +2620,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T19:44:55.213Z",
   "coverage": 2,
-  "score": 10,
-  "cluster": "bdc5460fe5b1"
+  "score": 8.07,
+  "cluster": "02aaf262e679"
  },
  {
   "id": "850641901a97",
@@ -1980,7 +2636,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 3,
-  "score": 12.98,
+  "score": 11.05,
   "cluster": "af7d21ae5506"
  },
  {
@@ -1996,7 +2652,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.96,
+  "score": 5.03,
   "cluster": "f948545e9c63"
  },
  {
@@ -2012,7 +2668,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 3,
-  "score": 12.95,
+  "score": 11.02,
   "cluster": "57741d804cda"
  },
  {
@@ -2028,7 +2684,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 5.44,
+  "score": 3.51,
   "cluster": "4f39c54e4ba9"
  },
  {
@@ -2044,7 +2700,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.42,
+  "score": 3.49,
   "cluster": "a52ff9c120f6"
  },
  {
@@ -2060,7 +2716,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 3,
-  "score": 14.39,
+  "score": 12.46,
   "cluster": "523aaf603795"
  },
  {
@@ -2076,7 +2732,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 5,
-  "score": 18.88,
+  "score": 16.95,
   "cluster": "bf0430179b98"
  },
  {
@@ -2092,7 +2748,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.38,
+  "score": 3.44,
   "cluster": "f1377081d55a"
  },
  {
@@ -2108,7 +2764,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.87,
+  "score": 4.94,
   "cluster": "dd64ea4486bc"
  },
  {
@@ -2124,7 +2780,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": -6.63,
+  "score": -8.56,
   "cluster": "273cd1eec183"
  },
  {
@@ -2140,7 +2796,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 5.37,
+  "score": 3.44,
   "cluster": "eed303663640"
  },
  {
@@ -2156,7 +2812,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.87,
+  "score": 4.94,
   "cluster": "0f2864977fed"
  },
  {
@@ -2172,7 +2828,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.37,
+  "score": 3.44,
   "cluster": "d5f2de3be708"
  },
  {
@@ -2188,7 +2844,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.37,
+  "score": 3.44,
   "cluster": "c25bd23f225e"
  },
  {
@@ -2204,7 +2860,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 4,
-  "score": 17.36,
+  "score": 15.43,
   "cluster": "1f29498ab381"
  },
  {
@@ -2220,7 +2876,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.27,
+  "score": 3.34,
   "cluster": "799b0a70e94c"
  },
  {
@@ -2236,7 +2892,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": -6.74,
+  "score": -8.67,
   "cluster": "1942bfa31ee5"
  },
  {
@@ -2252,7 +2908,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 3,
-  "score": 11.25,
+  "score": 9.32,
   "cluster": "99a62b64b2bd"
  },
  {
@@ -2268,7 +2924,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 2,
-  "score": 8.15,
+  "score": 6.22,
   "cluster": "775991a0c037"
  },
  {
@@ -2284,7 +2940,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 2,
-  "score": 8.13,
+  "score": 6.2,
   "cluster": "68a48020a6a7"
  },
  {
@@ -2300,7 +2956,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.57,
+  "score": 4.64,
   "cluster": "766fd3a4860f"
  },
  {
@@ -2316,7 +2972,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.07,
+  "score": 3.13,
   "cluster": "f1539aa18efa"
  },
  {
@@ -2332,7 +2988,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.05,
+  "score": 3.12,
   "cluster": "a851afec1b9c"
  },
  {
@@ -2348,7 +3004,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 2,
-  "score": 9.54,
+  "score": 7.61,
   "cluster": "a3457cccbee1"
  },
  {
@@ -2364,7 +3020,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 8.04,
+  "score": 6.11,
   "cluster": "40784f2b0024"
  },
  {
@@ -2380,7 +3036,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 5.04,
+  "score": 3.11,
   "cluster": "7eae0a5f76de"
  },
  {
@@ -2396,7 +3052,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.04,
+  "score": 3.11,
   "cluster": "579e929446bb"
  },
  {
@@ -2412,7 +3068,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.04,
+  "score": 3.1,
   "cluster": "7795459365a1"
  },
  {
@@ -2428,8 +3084,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 2,
-  "score": 8.04,
-  "cluster": "c1091c55604d"
+  "score": 6.1,
+  "cluster": "1e9e47fb6b07"
  },
  {
   "id": "24bf34fe365c",
@@ -2444,7 +3100,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 2,
-  "score": 9.54,
+  "score": 7.6,
   "cluster": "24bf34fe365c"
  },
  {
@@ -2460,7 +3116,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 2,
-  "score": 8.04,
+  "score": 6.1,
   "cluster": "68fc7f027f5e"
  },
  {
@@ -2476,7 +3132,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.03,
+  "score": 2.1,
   "cluster": "15c0095c5112"
  },
  {
@@ -2492,7 +3148,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.96,
+  "score": 3.03,
   "cluster": "f9d5cdf93d18"
  },
  {
@@ -2508,7 +3164,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.92,
+  "score": 2.98,
   "cluster": "febbf405c8d7"
  },
  {
@@ -2524,7 +3180,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.39,
+  "score": 4.45,
   "cluster": "f41d45ff2352"
  },
  {
@@ -2540,7 +3196,7 @@
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 1,
-  "score": 4.87,
+  "score": 2.94,
   "cluster": "401b6dbf8af1"
  },
  {
@@ -2556,7 +3212,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 2,
-  "score": 9.3,
+  "score": 7.37,
   "cluster": "f8d75f51bcc0"
  },
  {
@@ -2572,7 +3228,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.79,
+  "score": 2.85,
   "cluster": "ed78a8617eef"
  },
  {
@@ -2588,7 +3244,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 6.27,
+  "score": 4.34,
   "cluster": "ff177916e735"
  },
  {
@@ -2604,7 +3260,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.73,
+  "score": 2.8,
   "cluster": "079141b101ac"
  },
  {
@@ -2620,7 +3276,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 2,
-  "score": 7.72,
+  "score": 5.79,
   "cluster": "72fd4e75dc77"
  },
  {
@@ -2636,7 +3292,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.71,
+  "score": 2.78,
   "cluster": "69218b7665af"
  },
  {
@@ -2652,7 +3308,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.71,
+  "score": 2.77,
   "cluster": "f0b9365ea687"
  },
  {
@@ -2668,7 +3324,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.71,
+  "score": 2.77,
   "cluster": "a86617b72617"
  },
  {
@@ -2684,7 +3340,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 7.7,
+  "score": 5.77,
   "cluster": "03ea1be5c97e"
  },
  {
@@ -2700,7 +3356,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.7,
+  "score": 2.77,
   "cluster": "8de58f2cfe06"
  },
  {
@@ -2716,7 +3372,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.7,
+  "score": 2.77,
   "cluster": "256ac72b6984"
  },
  {
@@ -2732,7 +3388,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.7,
+  "score": 2.77,
   "cluster": "8810ea4b105e"
  },
  {
@@ -2748,7 +3404,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.7,
+  "score": 2.77,
   "cluster": "5d4487addb32"
  },
  {
@@ -2764,7 +3420,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.2,
+  "score": 4.27,
   "cluster": "783e7d1a9721"
  },
  {
@@ -2780,7 +3436,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.66,
+  "score": 2.73,
   "cluster": "63d9ea17a91a"
  },
  {
@@ -2796,7 +3452,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 3,
-  "score": 10.64,
+  "score": 8.71,
   "cluster": "a1858478037c"
  },
  {
@@ -2812,7 +3468,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.08,
+  "score": 4.14,
   "cluster": "d8477e8fd9fb"
  },
  {
@@ -2828,7 +3484,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.54,
+  "score": 2.6,
   "cluster": "5daf21bf16c6"
  },
  {
@@ -2844,7 +3500,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 7.48,
+  "score": 5.54,
   "cluster": "568a6779dd0f"
  },
  {
@@ -2860,7 +3516,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.4,
+  "score": 2.46,
   "cluster": "959ac01a4b12"
  },
  {
@@ -2876,7 +3532,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.39,
+  "score": 2.46,
   "cluster": "14c54fed7327"
  },
  {
@@ -2892,7 +3548,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.38,
+  "score": 2.44,
   "cluster": "4e291d47d2ed"
  },
  {
@@ -2908,7 +3564,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": -8.62,
+  "score": -10.56,
   "cluster": "e2ecf420f3dd"
  },
  {
@@ -2924,7 +3580,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 5.88,
+  "score": 3.94,
   "cluster": "880377b0bc9f"
  },
  {
@@ -2940,7 +3596,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.37,
+  "score": 2.44,
   "cluster": "7af4faf54ad9"
  },
  {
@@ -2956,7 +3612,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 2,
-  "score": 7.37,
+  "score": 5.44,
   "cluster": "04043324be24"
  },
  {
@@ -2972,7 +3628,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 3,
-  "score": 11.87,
+  "score": 9.94,
   "cluster": "865e8a731f24"
  },
  {
@@ -2984,11 +3640,11 @@
   "excerpt": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
   "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-Portugal-DJ-01-fpgw/00int-Portugal-DJ-01-fpgw-mediumSquareAt3X.jpg",
-  "date": "2026-12-25T10:00:11.000Z",
+  "date": "2026-12-25T10:00:12.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.37,
+  "score": 2.44,
   "cluster": "7474e500358b"
  },
  {
@@ -3004,7 +3660,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.37,
+  "score": 2.44,
   "cluster": "0879cee55fb6"
  },
  {
@@ -3020,7 +3676,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.37,
+  "score": 1.44,
   "cluster": "f413ab9d47e6"
  },
  {
@@ -3036,7 +3692,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 2,
-  "score": 8.84,
+  "score": 6.9,
   "cluster": "a4ceacad3730"
  },
  {
@@ -3052,7 +3708,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 3,
-  "score": 11.77,
+  "score": 9.84,
   "cluster": "5e24872e1382"
  },
  {
@@ -3068,7 +3724,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.2,
+  "score": 2.26,
   "cluster": "92ec020c2bb2"
  },
  {
@@ -3084,7 +3740,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.04,
+  "score": 2.11,
   "cluster": "eca8890f3772"
  },
  {
@@ -3099,9 +3755,9 @@
   "date": "2026-12-25T08:54:51.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
-  "coverage": 5,
-  "score": 20.51,
-  "cluster": "f5801132dcba"
+  "coverage": 6,
+  "score": 21.58,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "ce44b299597a",
@@ -3116,7 +3772,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.99,
+  "score": 2.05,
   "cluster": "ce44b299597a"
  },
  {
@@ -3131,8 +3787,8 @@
   "date": "2026-12-25T08:49:21.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
-  "coverage": 3,
-  "score": 9.98,
+  "coverage": 2,
+  "score": 5.04,
   "cluster": "23549bd184cc"
  },
  {
@@ -3148,7 +3804,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.96,
+  "score": 2.03,
   "cluster": "fcdd0930bd9c"
  },
  {
@@ -3164,7 +3820,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.45,
+  "score": 3.52,
   "cluster": "22007d11ca60"
  },
  {
@@ -3180,7 +3836,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.79,
+  "score": 1.85,
   "cluster": "b1f317e40819"
  },
  {
@@ -3196,7 +3852,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.74,
+  "score": 1.81,
   "cluster": "f9d4e8fb443f"
  },
  {
@@ -3212,7 +3868,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.72,
+  "score": 1.79,
   "cluster": "107c3680bfe6"
  },
  {
@@ -3228,7 +3884,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.71,
+  "score": 1.77,
   "cluster": "32170e86948b"
  },
  {
@@ -3244,7 +3900,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 5.14,
+  "score": 3.2,
   "cluster": "f441bff6c9e0"
  },
  {
@@ -3260,7 +3916,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.52,
+  "score": 4.58,
   "cluster": "9a3779820514"
  },
  {
@@ -3276,7 +3932,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.43,
+  "score": 1.5,
   "cluster": "e094f79c26ca"
  },
  {
@@ -3292,7 +3948,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.43,
+  "score": 1.5,
   "cluster": "9e489fec728b"
  },
  {
@@ -3308,7 +3964,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 6.4,
+  "score": 4.47,
   "cluster": "a3c849ae02d1"
  },
  {
@@ -3324,7 +3980,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.87,
+  "score": 2.94,
   "cluster": "0cd6c793585a"
  },
  {
@@ -3340,7 +3996,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 2,
-  "score": 6.34,
+  "score": 4.41,
   "cluster": "436b939fadb4"
  },
  {
@@ -3356,7 +4012,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 4.84,
+  "score": 2.91,
   "cluster": "31cfde79d998"
  },
  {
@@ -3372,7 +4028,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.31,
+  "score": 1.37,
   "cluster": "9f965b9a9642"
  },
  {
@@ -3388,7 +4044,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 6.3,
+  "score": 4.37,
   "cluster": "a68819b17b3d"
  },
  {
@@ -3403,8 +4059,8 @@
   "date": "2026-12-25T06:46:39.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
-  "coverage": 9,
-  "score": 24.3,
+  "coverage": 8,
+  "score": 22.36,
   "cluster": "3b591ee7313e"
  },
  {
@@ -3420,7 +4076,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.26,
+  "score": 1.33,
   "cluster": "d1ed2ef8ef14"
  },
  {
@@ -3436,7 +4092,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.24,
+  "score": 1.31,
   "cluster": "26504661ec3b"
  },
  {
@@ -3452,7 +4108,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.24,
+  "score": 1.31,
   "cluster": "e343e59851a7"
  },
  {
@@ -3468,7 +4124,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 1,
-  "score": 4.64,
+  "score": 2.71,
   "cluster": "eca77b0fca4c"
  },
  {
@@ -3484,7 +4140,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.514Z",
   "coverage": 1,
-  "score": 3.13,
+  "score": 1.2,
   "cluster": "93ac1c065a42"
  },
  {
@@ -3500,7 +4156,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 7,
-  "score": 21.04,
+  "score": 19.11,
   "cluster": "bf8cdc4c2063"
  },
  {
@@ -3516,7 +4172,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.93,
+  "score": 1,
   "cluster": "ea89ca497a73"
  },
  {
@@ -3532,7 +4188,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T13:33:58.513Z",
   "coverage": 3,
-  "score": 8.92,
+  "score": 7,
   "cluster": "4d86d8288f40"
  },
  {
@@ -3548,7 +4204,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 5.88,
+  "score": 4,
   "cluster": "4d86d8288f40"
  },
  {
@@ -3564,7 +4220,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.88,
+  "score": 1,
   "cluster": "74cdfb63e948"
  },
  {
@@ -3580,7 +4236,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.84,
+  "score": 1,
   "cluster": "848dbd9238a1"
  },
  {
@@ -3596,7 +4252,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 11.77,
+  "score": 10,
   "cluster": "8c793c751256"
  },
  {
@@ -3612,7 +4268,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 4.21,
+  "score": 2.5,
   "cluster": "90d671ea6b40"
  },
  {
@@ -3628,7 +4284,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.71,
+  "score": 1,
   "cluster": "dfe29064db2a"
  },
  {
@@ -3644,7 +4300,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 4.21,
+  "score": 2.5,
   "cluster": "3cb73de351d2"
  },
  {
@@ -3660,8 +4316,8 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 5.71,
-  "cluster": "9b7356d7b2f8"
+  "score": 4,
+  "cluster": "1ae2b6b8a99d"
  },
  {
   "id": "ccf63a5ae11e",
@@ -3676,7 +4332,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 4.21,
+  "score": 2.5,
   "cluster": "ccf63a5ae11e"
  },
  {
@@ -3692,7 +4348,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 4.21,
+  "score": 2.5,
   "cluster": "0581f5f534d5"
  },
  {
@@ -3708,7 +4364,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.71,
+  "score": 1,
   "cluster": "3a3726aa0aae"
  },
  {
@@ -3724,7 +4380,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 5.7,
+  "score": 4,
   "cluster": "72fd4e75dc77"
  },
  {
@@ -3739,8 +4395,8 @@
   "date": "2026-12-25T04:58:44.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
-  "coverage": 9,
-  "score": 23.7,
+  "coverage": 8,
+  "score": 22,
   "cluster": "3b591ee7313e"
  },
  {
@@ -3755,9 +4411,9 @@
   "date": "2026-12-25T04:52:42.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
-  "coverage": 6,
-  "score": 20.66,
-  "cluster": "f5801132dcba"
+  "coverage": 7,
+  "score": 22,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "0fec7107e165",
@@ -3772,7 +4428,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 4.01,
+  "score": 2.5,
   "cluster": "0fec7107e165"
  },
  {
@@ -3788,7 +4444,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.5,
+  "score": 1,
   "cluster": "a01a12792e88"
  },
  {
@@ -3804,7 +4460,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 3,
-  "score": 9.96,
+  "score": 8.5,
   "cluster": "c3d252ea22ac"
  },
  {
@@ -3820,7 +4476,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 5.46,
+  "score": 4,
   "cluster": "2badcaa8c2fe"
  },
  {
@@ -3836,7 +4492,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.43,
+  "score": 1,
   "cluster": "9bfc38805069"
  },
  {
@@ -3852,7 +4508,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.39,
+  "score": 1,
   "cluster": "895d53e31397"
  },
  {
@@ -3868,7 +4524,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 6.86,
+  "score": 5.5,
   "cluster": "73e33dd25801"
  },
  {
@@ -3884,7 +4540,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.33,
+  "score": 1,
   "cluster": "77446c2c7c81"
  },
  {
@@ -3900,7 +4556,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 8.33,
+  "score": 7,
   "cluster": "801fa70717ce"
  },
  {
@@ -3916,7 +4572,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 5.29,
+  "score": 4,
   "cluster": "58d466e8d77d"
  },
  {
@@ -3932,7 +4588,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 5.21,
+  "score": 4,
   "cluster": "a8dc31505473"
  },
  {
@@ -3948,7 +4604,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 5.15,
+  "score": 4,
   "cluster": "c1a7ecf46909"
  },
  {
@@ -3963,8 +4619,8 @@
   "date": "2026-12-25T03:07:41.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
-  "coverage": 3,
-  "score": 9.58,
+  "coverage": 2,
+  "score": 5.5,
   "cluster": "d512b58a7042"
  },
  {
@@ -3980,7 +4636,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 3.55,
+  "score": 2.5,
   "cluster": "1b7d5d75fe4d"
  },
  {
@@ -3996,7 +4652,7 @@
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 2,
-  "score": 8.03,
+  "score": 7,
   "cluster": "a9858620e385"
  },
  {
@@ -4011,9 +4667,9 @@
   "date": "2026-12-25T02:52:40.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
-  "coverage": 6,
-  "score": 21.5,
-  "cluster": "f5801132dcba"
+  "coverage": 7,
+  "score": 23.5,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "0744a8ec84cb",
@@ -4028,7 +4684,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 1.91,
+  "score": 1,
   "cluster": "0744a8ec84cb"
  },
  {
@@ -4044,7 +4700,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 4.88,
+  "score": 4,
   "cluster": "4e648317e560"
  },
  {
@@ -4060,7 +4716,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 1.87,
+  "score": 1,
   "cluster": "9ef50cd50bac"
  },
  {
@@ -4076,7 +4732,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 4.84,
+  "score": 4,
   "cluster": "52a9c15736a0"
  },
  {
@@ -4092,7 +4748,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 3.23,
+  "score": 2.5,
   "cluster": "b16ad74c8663"
  },
  {
@@ -4108,7 +4764,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 6.14,
+  "score": 5.5,
   "cluster": "6b63a5804a01"
  },
  {
@@ -4124,7 +4780,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": -10.37,
+  "score": -11,
   "cluster": "228d89a3bd83"
  },
  {
@@ -4140,7 +4796,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 4.56,
+  "score": 4,
   "cluster": "e9465c8aa0d8"
  },
  {
@@ -4156,7 +4812,7 @@
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.903Z",
   "coverage": 1,
-  "score": 2.99,
+  "score": 2.5,
   "cluster": "febdabda6745"
  },
  {
@@ -4172,7 +4828,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 1.48,
+  "score": 1,
   "cluster": "350dcf0eedc0"
  },
  {
@@ -4188,7 +4844,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 1.46,
+  "score": 1,
   "cluster": "98aa256e26ce"
  },
  {
@@ -4204,7 +4860,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 4.4,
+  "score": 4,
   "cluster": "fa6629151a68"
  },
  {
@@ -4220,7 +4876,7 @@
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 5,
-  "score": 1.37,
+  "score": 1,
   "cluster": "bf0430179b98"
  },
  {
@@ -4236,7 +4892,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 4.25,
+  "score": 4,
   "cluster": "fd79f0e8f434"
  },
  {
@@ -4252,7 +4908,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 4.24,
+  "score": 4,
   "cluster": "00497afb0db7"
  },
  {
@@ -4268,8 +4924,8 @@
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
   "coverage": 2,
-  "score": 8.72,
-  "cluster": "f5801132dcba"
+  "score": 8.5,
+  "cluster": "8c793c751256"
  },
  {
   "id": "8f65c43111b4",
@@ -4284,7 +4940,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 2,
-  "score": 4.21,
+  "score": 4,
   "cluster": "3f3f442a7b12"
  },
  {
@@ -4300,7 +4956,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 1.21,
+  "score": 1,
   "cluster": "6fa588d9f813"
  },
  {
@@ -4316,7 +4972,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.7,
+  "score": 2.5,
   "cluster": "e5aa138af555"
  },
  {
@@ -4332,7 +4988,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 3,
-  "score": 7.16,
+  "score": 7,
   "cluster": "a1858478037c"
  },
  {
@@ -4348,7 +5004,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 2.66,
+  "score": 2.5,
   "cluster": "0bacf846a7b5"
  },
  {
@@ -4364,7 +5020,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 3,
-  "score": 7.13,
+  "score": 7,
   "cluster": "34a842e25fd3"
  },
  {
@@ -4380,7 +5036,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 1.09,
+  "score": 1,
   "cluster": "2d4b55c89e66"
  },
  {
@@ -4396,7 +5052,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T23:53:22.768Z",
   "coverage": 1,
-  "score": 1.05,
+  "score": 1,
   "cluster": "2b1de9782c7a"
  },
  {
@@ -4412,7 +5068,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 1.05,
+  "score": 1,
   "cluster": "c81ff290f688"
  },
  {
@@ -4428,7 +5084,7 @@
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
   "coverage": 1,
-  "score": 4.04,
+  "score": 4,
   "cluster": "5187db84666d"
  },
  {
@@ -4475,9 +5131,9 @@
   "date": "2026-12-24T23:41:23.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
-  "coverage": 6,
-  "score": 17.5,
-  "cluster": "f5801132dcba"
+  "coverage": 7,
+  "score": 20.5,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "a23bbc384b17",
@@ -4507,9 +5163,9 @@
   "date": "2026-12-24T23:34:00.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 5,
-  "score": 16,
-  "cluster": "f5801132dcba"
+  "coverage": 6,
+  "score": 19,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "c379d4e873af",
@@ -4557,7 +5213,7 @@
   "firstSeen": "2026-12-25T19:44:55.212Z",
   "coverage": 2,
   "score": 4,
-  "cluster": "58d466e8d77d"
+  "cluster": "8e6908e3bc31"
  },
  {
   "id": "6aa9c5dacb64",
@@ -4571,8 +5227,8 @@
   "date": "2026-12-24T23:08:08.000Z",
   "noDate": false,
   "firstSeen": "2026-12-25T05:47:45.502Z",
-  "coverage": 7,
-  "score": 22,
+  "coverage": 6,
+  "score": 19,
   "cluster": "3b591ee7313e"
  },
  {
@@ -4594,7 +5250,7 @@
  {
   "id": "67d765785676",
   "lang": "en",
-  "cat": "world",
+  "cat": "politics",
   "source": "The New York Times",
   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
   "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
@@ -4699,8 +5355,8 @@
   "date": "2026-12-24T22:32:42.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 7,
-  "score": 22,
+  "coverage": 6,
+  "score": 19,
   "cluster": "3b591ee7313e"
  },
  {
@@ -4827,9 +5483,9 @@
   "date": "2026-12-24T21:54:52.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 5,
-  "score": 16,
-  "cluster": "0a4b659028ef"
+  "coverage": 6,
+  "score": 19,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "1937a0689a80",
@@ -4971,9 +5627,9 @@
   "date": "2026-12-24T21:18:41.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "db8b89f80edd"
+  "coverage": 2,
+  "score": 4,
+  "cluster": "d641aa3fbebd"
  },
  {
   "id": "1cce6d98e5a4",
@@ -5003,7 +5659,7 @@
   "date": "2026-12-24T21:03:00.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 9,
+  "coverage": 8,
   "score": 22,
   "cluster": "3b591ee7313e"
  },
@@ -5147,8 +5803,8 @@
   "date": "2026-12-24T20:26:50.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 2,
-  "score": 5.5,
+  "coverage": 3,
+  "score": 8.5,
   "cluster": "5a7bc610106e"
  },
  {
@@ -5179,8 +5835,8 @@
   "date": "2026-12-24T20:19:46.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 4,
-  "score": 11.5,
+  "coverage": 5,
+  "score": 14.5,
   "cluster": "daed528242f2"
  },
  {
@@ -5227,9 +5883,9 @@
   "date": "2026-12-24T20:12:06.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 1,
-  "score": 2.5,
-  "cluster": "1cd18bf66cfe"
+  "coverage": 4,
+  "score": 11.5,
+  "cluster": "fe22329a900c"
  },
  {
   "id": "48187c9eacdb",
@@ -5403,8 +6059,8 @@
   "date": "2026-12-24T19:30:36.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 2,
-  "score": 4,
+  "coverage": 3,
+  "score": 7,
   "cluster": "daed528242f2"
  },
  {
@@ -5499,8 +6155,8 @@
   "date": "2026-12-24T19:16:27.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 2,
-  "score": 5.5,
+  "coverage": 1,
+  "score": 2.5,
   "cluster": "9c0dc24816d0"
  },
  {
@@ -5563,7 +6219,7 @@
   "date": "2026-12-24T19:09:46.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 9,
+  "coverage": 8,
   "score": 22,
   "cluster": "3b591ee7313e"
  },
@@ -5595,8 +6251,8 @@
   "date": "2026-12-24T19:05:29.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.903Z",
-  "coverage": 3,
-  "score": 8.5,
+  "coverage": 2,
+  "score": 5.5,
   "cluster": "2cf8c47cee3e"
  },
  {
@@ -5661,7 +6317,7 @@
   "firstSeen": "2026-12-24T22:46:12.902Z",
   "coverage": 4,
   "score": 10,
-  "cluster": "5c6b83960a8a"
+  "cluster": "1e9e47fb6b07"
  },
  {
   "id": "b6b73b6c7ccf",
@@ -5755,9 +6411,9 @@
   "date": "2026-12-24T18:27:49.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.903Z",
-  "coverage": 6,
-  "score": 17.5,
-  "cluster": "f5801132dcba"
+  "coverage": 7,
+  "score": 20.5,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "3cb599480e54",
@@ -5819,9 +6475,9 @@
   "date": "2026-12-24T18:03:22.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "2e3d1a3e4766"
+  "coverage": 3,
+  "score": 7,
+  "cluster": "5a7bc610106e"
  },
  {
   "id": "2badcaa8c2fe",
@@ -5901,7 +6557,7 @@
   "firstSeen": "2026-12-24T22:46:12.903Z",
   "coverage": 2,
   "score": 4,
-  "cluster": "99a62b64b2bd"
+  "cluster": "d641aa3fbebd"
  },
  {
   "id": "61dd837101b9",
@@ -5931,7 +6587,7 @@
   "date": "2026-12-24T17:54:17.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T22:46:12.902Z",
-  "coverage": 8,
+  "coverage": 7,
   "score": 20.5,
   "cluster": "3b591ee7313e"
  },
@@ -6763,9 +7419,9 @@
   "date": "2026-12-24T15:45:00.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "222bf204859e"
+  "coverage": 2,
+  "score": 4,
+  "cluster": "8a2f18fbdbb1"
  },
  {
   "id": "4261faa82607",
@@ -6989,7 +7645,7 @@
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 2,
   "score": 4,
-  "cluster": "ebdb949b2f3a"
+  "cluster": "eebaf5a24a20"
  },
  {
   "id": "57676a2f3a2f",
@@ -7019,8 +7675,8 @@
   "date": "2026-12-24T15:18:37.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 3,
-  "score": 8.5,
+  "coverage": 2,
+  "score": 5.5,
   "cluster": "a5e223939794"
  },
  {
@@ -7067,8 +7723,8 @@
   "date": "2026-12-24T15:06:36.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 3,
-  "score": 8.5,
+  "coverage": 2,
+  "score": 5.5,
   "cluster": "ed2545e5d76d"
  },
  {
@@ -7163,8 +7819,8 @@
   "date": "2026-12-24T14:58:00.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 3,
-  "score": 8.5,
+  "coverage": 2,
+  "score": 5.5,
   "cluster": "1f29498ab381"
  },
  {
@@ -7227,8 +7883,8 @@
   "date": "2026-12-24T14:36:36.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 6,
-  "score": 19,
+  "coverage": 5,
+  "score": 16,
   "cluster": "34a842e25fd3"
  },
  {
@@ -7243,8 +7899,8 @@
   "date": "2026-12-24T14:25:12.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 3,
-  "score": 8.5,
+  "coverage": 2,
+  "score": 5.5,
   "cluster": "ed2545e5d76d"
  },
  {
@@ -7499,8 +8155,8 @@
   "date": "2026-12-24T13:49:53.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 3,
-  "score": 8.5,
+  "coverage": 2,
+  "score": 5.5,
   "cluster": "a5e223939794"
  },
  {
@@ -7789,7 +8445,7 @@
   "firstSeen": "2026-12-24T08:43:36.440Z",
   "coverage": 2,
   "score": 4,
-  "cluster": "436b939fadb4"
+  "cluster": "1ae2b6b8a99d"
  },
  {
   "id": "43b7f5a79768",
@@ -7883,8 +8539,8 @@
   "date": "2026-12-24T13:00:19.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 4,
-  "score": 11.5,
+  "coverage": 3,
+  "score": 8.5,
   "cluster": "2cf8c47cee3e"
  },
  {
@@ -7963,8 +8619,8 @@
   "date": "2026-12-24T12:52:12.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T00:12:10.012Z",
-  "coverage": 5,
-  "score": 16,
+  "coverage": 4,
+  "score": 13,
   "cluster": "34a842e25fd3"
  },
  {
@@ -7981,7 +8637,7 @@
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 3,
   "score": 8.5,
-  "cluster": "bdc5460fe5b1"
+  "cluster": "02aaf262e679"
  },
  {
   "id": "422e7ee0f206",
@@ -8379,9 +9035,9 @@
   "date": "2026-12-24T11:32:38.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "b9805e998c22"
+  "coverage": 2,
+  "score": 4,
+  "cluster": "68f276d9986d"
  },
  {
   "id": "648b0224b5b6",
@@ -8491,8 +9147,8 @@
   "date": "2026-12-24T11:09:17.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T00:12:10.012Z",
-  "coverage": 5,
-  "score": 14.5,
+  "coverage": 4,
+  "score": 11.5,
   "cluster": "34a842e25fd3"
  },
  {
@@ -8635,8 +9291,8 @@
   "date": "2026-12-24T10:50:37.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 7,
-  "score": 22,
+  "coverage": 6,
+  "score": 19,
   "cluster": "3b591ee7313e"
  },
  {
@@ -8784,22 +9440,6 @@
   "cluster": "8578bfb01e24"
  },
  {
-  "id": "1237246028a9",
-  "lang": "en",
-  "cat": "politics",
-  "source": "The New York Times",
-  "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
-  "excerpt": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
-  "link": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
-  "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg",
-  "date": "2026-12-24T10:00:58.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "1237246028a9"
- },
- {
   "id": "5bc0f3ce1cd7",
   "lang": "en",
   "cat": "world",
@@ -8829,7 +9469,7 @@
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 2,
   "score": -8,
-  "cluster": "0edd68bf1b00"
+  "cluster": "0dea6699fe09"
  },
  {
   "id": "7b7fb332d345",
@@ -8839,7 +9479,7 @@
   "title": "In 2027, Record Your Customer Service Calls to Avoid Travel Hiccups",
   "excerpt": "This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something new.",
   "link": "https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html",
-  "image": "https://static01.nyt.com/images/2026/12/22/travel/22trippedup-illo/22trippedup-illo-mediumSquareAt3X.jpg",
+  "image": "https://static01.nyt.com/images/2026/12/26/travel/22trippedup-illo/22trippedup-illo-mediumSquareAt3X.jpg",
   "date": "2026-12-24T10:00:14.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
@@ -8939,8 +9579,8 @@
   "date": "2026-12-24T09:29:46.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 2,
-  "score": 5.5,
+  "coverage": 1,
+  "score": 2.5,
   "cluster": "8921d9d00217"
  },
  {
@@ -8955,8 +9595,8 @@
   "date": "2026-12-24T09:08:08.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 2,
-  "score": 8.5,
+  "coverage": 1,
+  "score": 5.5,
   "cluster": "4a3fcec9bb11"
  },
  {
@@ -8989,7 +9629,7 @@
   "firstSeen": "2026-12-24T17:12:34.630Z",
   "coverage": 3,
   "score": 7,
-  "cluster": "c41e2006d527"
+  "cluster": "1ae2b6b8a99d"
  },
  {
   "id": "c76a04c7452e",
@@ -9035,9 +9675,9 @@
   "date": "2026-12-24T08:39:26.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 2.5,
-  "cluster": "ae64d6b43cc5"
+  "coverage": 2,
+  "score": 5.5,
+  "cluster": "7c1096aa9dbb"
  },
  {
   "id": "f0a7885fe3e5",
@@ -9195,9 +9835,9 @@
   "date": "2026-12-24T08:03:00.000Z",
   "noDate": false,
   "firstSeen": "2026-12-23T18:57:05.552Z",
-  "coverage": 6,
-  "score": 17.5,
-  "cluster": "56be1ab1f420"
+  "coverage": 7,
+  "score": 20.5,
+  "cluster": "402ee46b3a3a"
  },
  {
   "id": "22d33e8a5011",
@@ -9243,8 +9883,8 @@
   "date": "2026-12-24T07:53:55.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 5,
-  "score": 14.5,
+  "coverage": 4,
+  "score": 11.5,
   "cluster": "34a842e25fd3"
  },
  {
@@ -9392,342 +10032,6 @@
   "cluster": "79bb49440e16"
  },
  {
-  "id": "b9f025166d5c",
-  "lang": "en",
-  "cat": "tech",
-  "source": "The Guardian",
-  "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-  "excerpt": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked…",
-  "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-  "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=700&quality=85&auto=format&fit=max&s=55b587cbb97a882431954d37fa65e1ab",
-  "date": "2026-12-24T07:00:54.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 2.5,
-  "cluster": "b9f025166d5c"
- },
- {
-  "id": "d9affdd11279",
-  "lang": "en",
-  "cat": "world",
-  "source": "The Guardian",
-  "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
-  "excerpt": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten to roll across the shop…",
-  "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
-  "image": "https://i.guim.co.uk/img/media/84b1e006068f3acbc0370e2b93ee8cd58b5b446e/769_0_3513_2814/master/3513.jpg?width=700&quality=85&auto=format&fit=max&s=cd9d8fd64ceb9e7ee199968e7dd6a100",
-  "date": "2026-12-24T06:59:34.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 2,
-  "score": 4,
-  "cluster": "9c0dc24816d0"
- },
- {
-  "id": "d8f72f9f04c4",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Chilean police clash with protestors over copper mine spill",
-  "excerpt": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798095305.jpg?resize=1920%2C1080&quality=80",
-  "date": "2026-12-24T06:55:16.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "d8f72f9f04c4"
- },
- {
-  "id": "0a452aca50b5",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Why I find little comfort in the Christmas truce in Ukraine",
-  "excerpt": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
-  "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b8364-1798013796.jpg?resize=1920%2C1440",
-  "date": "2026-12-24T06:46:27.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 2,
-  "score": 5.5,
-  "cluster": "4a3fcec9bb11"
- },
- {
-  "id": "2447d7740d78",
-  "lang": "en",
-  "cat": "world",
-  "source": "The New York Times",
-  "title": "10 Historic Days",
-  "excerpt": "Historians and scholars debated which days of the past 175 years changed the world. These made the cut.",
-  "link": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
-  "image": "",
-  "date": "2026-12-24T06:42:04.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T00:12:10.013Z",
-  "coverage": 1,
-  "score": 0,
-  "cluster": "2447d7740d78"
- },
- {
-  "id": "1149e9f4a624",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-  "excerpt": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A1686-copy-1798056339.jpg?resize=1920%2C1440",
-  "date": "2026-12-24T06:29:52.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 2,
-  "score": 4,
-  "cluster": "1149e9f4a624"
- },
- {
-  "id": "305864888c17",
-  "lang": "en",
-  "cat": "world",
-  "source": "The Guardian",
-  "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
-  "excerpt": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email, free app or daily news podcast Anthony Albanese has acknowledged people will be doing it tough this festive season, as the federal…",
-  "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
-  "image": "https://i.guim.co.uk/img/media/1963204fd1481b524094ed5a5af004120d2f845a/74_0_361_289/master/361.jpg?width=700&quality=85&auto=format&fit=max&s=ca27fcfd3e52fd9922051bba99fb796f",
-  "date": "2026-12-24T06:17:25.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "305864888c17"
- },
- {
-  "id": "c51b9c99a0bb",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Digital Trends",
-  "title": "First private Tesla Cybercab drives itself home—and comes with a lot of fine print",
-  "excerpt": "Tesla has delivered its first driverless Cybercab to the private owner. And despite of its delivery the owner is still not an owner.",
-  "link": "https://www.digitaltrends.com/cars/first-private-tesla-cybercab-delivered/",
-  "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2024/10/tesla-cybercab-7.jpeg?resize=440%2C292&ssl=1",
-  "date": "2026-12-24T06:11:34.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 2,
-  "score": 5.5,
-  "cluster": "8921d9d00217"
- },
- {
-  "id": "4d8aba9154c3",
-  "lang": "en",
-  "cat": "world",
-  "source": "The Guardian",
-  "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-  "excerpt": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s…",
-  "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-  "image": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=90f8fba878ffe4b4b28070864967d6fc",
-  "date": "2026-12-24T06:00:54.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "4d8aba9154c3"
- },
- {
-  "id": "a7033d6c1f6e",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Digital Trends",
-  "title": "OpenAI is giving its wedding-planning AI agents a second chance, with stricter rules",
-  "excerpt": "OpenAI is bringing back the AI model whose agents threw themselves a wedding, now with stricter rules.",
-  "link": "https://www.digitaltrends.com/computing/openai-is-giving-its-wedding-planning-ai-agents-a-second-chance-with-stricter-rules/",
-  "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=440%2C292&ssl=1",
-  "date": "2026-12-24T05:46:55.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 9,
-  "score": 22,
-  "cluster": "3b591ee7313e"
- },
- {
-  "id": "10b40235c8af",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Interesting Engineering",
-  "title": "China’s edible battery could power pacemakers without bulky conventional batteries",
-  "excerpt": "In a breakthrough for medical technology, scientists in China have developed an edible, noodle-shaped battery...",
-  "link": "https://interestingengineering.com/energy/edible-noodle-shaped-battery-medical-devices",
-  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/tiny-edible-battery.jpg",
-  "date": "2026-12-24T05:46:33.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 2,
-  "score": 5.5,
-  "cluster": "99a62b64b2bd"
- },
- {
-  "id": "b5f70d54a24d",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-  "excerpt": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T143737Z_1791635741_RC2MDPAXSRQD_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1798090145_b6431b-1798090175.jpg?resize=1200%2C630&quality=80",
-  "date": "2026-12-24T05:45:04.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 4,
-  "cluster": "b5f70d54a24d"
- },
- {
-  "id": "2c5a44554c49",
-  "lang": "en",
-  "cat": "world",
-  "source": "The Guardian",
-  "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
-  "excerpt": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email, free app or daily news podcast Thousands of Australians have contracted Covid-19 in the…",
-  "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-  "image": "https://i.guim.co.uk/img/media/c68b930c8b040f3ef2c008e594040707d6a444c9/0_0_3096_2477/master/3096.jpg?width=700&quality=85&auto=format&fit=max&s=da36bd6391f3e708fd100e34501edacb",
-  "date": "2026-12-24T05:32:10.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 2.5,
-  "cluster": "2c5a44554c49"
- },
- {
-  "id": "36bfef2f7436",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Interesting Engineering",
-  "title": "Quantum trick lets physicists detect an atom without shining light directly on it",
-  "excerpt": "MIT physicists have demonstrated a way to detect an atom’s quantum state without shining a...",
-  "link": "https://interestingengineering.com/science/atom-quantum-state-detection-without-light",
-  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/quantum-state-atom.jpg",
-  "date": "2026-12-24T05:25:13.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "36bfef2f7436"
- },
- {
-  "id": "5d0966052ce9",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-  "excerpt": "Student movement that won October's election names Soskic its prime minister designate.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c928f-1798083215.jpg?resize=1920%2C1440",
-  "date": "2026-12-24T05:21:14.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 2.5,
-  "cluster": "5d0966052ce9"
- },
- {
-  "id": "be68f91c4107",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "New Atlas",
-  "title": "Food scraps and fungi could build the homes of Martians",
-  "excerpt": "Living in a giant mushroom might sound like something out of a children's fairy tale, but for the first inhabitants of the Moon or Mars, it could be a perfectly sensible housing solution. All they'd need to get started is a handful of spores, a…",
-  "link": "https://newatlas.com/technology/food-scraps-fungi-build-homes-martians/",
-  "image": "https://assets.newatlas.com/dims4/default/6842bcf/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F4b%2F37%2F86f1e19743589ebd9c6a20d0ba02%2Fmars-fungi-building.jpg",
-  "date": "2026-12-24T05:18:13.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "be68f91c4107"
- },
- {
-  "id": "78de70c30b4f",
-  "lang": "en",
-  "cat": "world",
-  "source": "The Guardian",
-  "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-  "excerpt": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone…",
-  "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-  "image": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=700&quality=85&auto=format&fit=max&s=21c6b93895ba55f12e0a8e93b8e3c4bd",
-  "date": "2026-12-24T05:02:56.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T00:12:10.012Z",
-  "coverage": 5,
-  "score": 14.5,
-  "cluster": "34a842e25fd3"
- },
- {
-  "id": "38d951a064be",
-  "lang": "en",
-  "cat": "world",
-  "source": "Foreign Policy",
-  "title": "How a Piece of Sandpaper Roughed Up Australia’s Self-Image",
-  "excerpt": "The national cricket team was caught out eight years ago—so why won’t this scandal go away?",
-  "link": "https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal/",
-  "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/Cricket-Illo-V2.png",
-  "date": "2026-12-24T05:01:53.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "38d951a064be"
- },
- {
-  "id": "76c7b4a24374",
-  "lang": "en",
-  "cat": "world",
-  "source": "The Guardian",
-  "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-  "excerpt": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email, free app or daily news podcast Christmas Eve started with an unseasonal…",
-  "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-  "image": "https://i.guim.co.uk/img/media/1b41c6db015bbc1c59eaff0b7b9c51ccaa6f5683/739_0_13003_10400/master/13003.jpg?width=700&quality=85&auto=format&fit=max&s=23294c6414186e5b84bec9234f609866",
-  "date": "2026-12-24T04:56:33.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T00:12:10.012Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "76c7b4a24374"
- },
- {
-  "id": "6cfcf4329e59",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Digital Trends",
-  "title": "Claude’s new mobile update brings AI-built widgets to your Lock Screen and Control Center",
-  "excerpt": "Anthropic rolled out a new update that allows you to create whatever widget you want with just a prompt, which can now be added to lock screen, action button, or even control center on your iPhone and on your Android.",
-  "link": "https://www.digitaltrends.com/computing/claude-ai-can-now-make-any-widget-on-your-phone-with-new-update/",
-  "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Claude-Widgets-Featured.jpg?resize=440%2C292&ssl=1",
-  "date": "2026-12-24T04:53:38.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "6cfcf4329e59"
- },
- {
-  "id": "eac14b62b3c2",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-  "excerpt": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1920%2C1440",
-  "date": "2026-12-24T04:36:40.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 2.5,
-  "cluster": "eac14b62b3c2"
- },
- {
   "id": "0f8f4416a43d",
   "lang": "en",
   "cat": "crypto",
@@ -9742,150 +10046,6 @@
   "coverage": 1,
   "score": -9.5,
   "cluster": "0f8f4416a43d"
- },
- {
-  "id": "735cd44718ab",
-  "lang": "en",
-  "cat": "world",
-  "source": "The Guardian",
-  "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-  "excerpt": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the…",
-  "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-  "image": "https://i.guim.co.uk/img/media/d3f3daeea52e4bbda650dfb52619ea35c60fcdf9/0_0_3544_2837/master/3544.jpg?width=700&quality=85&auto=format&fit=max&s=60687f4ed94be7239e15569e033321a3",
-  "date": "2026-12-24T04:17:18.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 3,
-  "score": 7,
-  "cluster": "2f18908acd45"
- },
- {
-  "id": "67aaa3a9ec88",
-  "lang": "en",
-  "cat": "world",
-  "source": "BBC News",
-  "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-  "excerpt": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-  "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
-  "date": "2026-12-24T04:06:39.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 3,
-  "score": 7,
-  "cluster": "2f18908acd45"
- },
- {
-  "id": "9ba4e96024c0",
-  "lang": "en",
-  "cat": "politics",
-  "source": "The Hill",
-  "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
-  "excerpt": "As the first of the three planned 48-hour holiday ceasefires begins between Russia and Ukraine, President Trump and his administration officials commemorated the step that would bring temporary relief in the countries that have been at war for…",
-  "link": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
-  "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26356685123971-e1798084694774.jpg?w=900",
-  "date": "2026-12-24T03:59:09.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 5.5,
-  "cluster": "9ba4e96024c0"
- },
- {
-  "id": "6521701c5cc4",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Interesting Engineering",
-  "title": "Lucid completes first Gravity robotaxi fleet ahead of Uber’s planned 2027 launch",
-  "excerpt": "US automaker Lucid Motors has completed its first fleet of Gravity SUVs for Uber’s planned...",
-  "link": "https://interestingengineering.com/transportation/lucid-gravity-robotaxi-uber-nuro-fleet",
-  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/lucid-robotaxi.jpg",
-  "date": "2026-12-24T03:55:27.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "6521701c5cc4"
- },
- {
-  "id": "cead4c1a8123",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Interesting Engineering",
-  "title": "New prototype underwater drone navigates to target and detonates explosive payload",
-  "excerpt": "Fresh out of stealth, Strydent Autonomous Technologies already has a milestone to its name. The...",
-  "link": "https://interestingengineering.com/military/strydent-autonomous-underwater-drone-test",
-  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/A-Strydent-autonomous-underwater-vehicle-deployed-from-a-tiltrotor-aircraft.jpg",
-  "date": "2026-12-24T03:47:01.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "cead4c1a8123"
- },
- {
-  "id": "786a9cf64bb1",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Finland shoots down flying object, probes suspected airspace violation",
-  "excerpt": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c55d2314e-1798067666.jpg?resize=1920%2C1440",
-  "date": "2026-12-24T03:46:57.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 5,
-  "score": 14.5,
-  "cluster": "1f29498ab381"
- },
- {
-  "id": "a39e09ba1a60",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Trump signs $1.4 trillion farm bill into law",
-  "excerpt": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798083796.jpg?resize=1920%2C1080&quality=80",
-  "date": "2026-12-24T03:43:41.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 3,
-  "score": 8.5,
-  "cluster": "a5e223939794"
- },
- {
-  "id": "433fdd994bb1",
-  "lang": "en",
-  "cat": "politics",
-  "source": "The New York Times",
-  "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
-  "excerpt": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”",
-  "link": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
-  "image": "https://static01.nyt.com/images/2026/06/01/multimedia/23dc-trump-library/01-DC-LIBRARY-PRINT-qkml-mediumSquareAt3X.jpg",
-  "date": "2026-12-24T03:27:29.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 3,
-  "score": 8.5,
-  "cluster": "ed2545e5d76d"
- },
- {
-  "id": "8605fae8e3b6",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-  "excerpt": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798082621.jpg?resize=1623%2C1080&quality=80",
-  "date": "2026-12-24T03:25:47.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 2,
-  "score": 4,
-  "cluster": "8605fae8e3b6"
  },
  {
   "id": "456ee90ed228",
@@ -9904,70 +10064,6 @@
   "cluster": "bf0430179b98"
  },
  {
-  "id": "6ef944d24244",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Interesting Engineering",
-  "title": "NASA prepares three rocket-powered drones for 2028 MoonFall mission to Moon’s South Pole",
-  "excerpt": "NASA is getting closer to building a fleet of autonomous flying drones that will explore...",
-  "link": "https://interestingengineering.com/space/nasa-moonfall-lunar-drones-moon-south-pole",
-  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Moonsfall-mission.jpg",
-  "date": "2026-12-24T03:08:54.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "6ef944d24244"
- },
- {
-  "id": "3db494617632",
-  "lang": "en",
-  "cat": "world",
-  "source": "BBC News",
-  "title": "Watch: Santa's many faces and festivities around the world",
-  "excerpt": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
-  "link": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3af1/live/5f034340-ff72-11f1-857b-116d6e26972c.jpg",
-  "date": "2026-12-24T02:57:57.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T17:12:34.630Z",
-  "coverage": 4,
-  "score": 10,
-  "cluster": "23549bd184cc"
- },
- {
-  "id": "bb695087adab",
-  "lang": "en",
-  "cat": "politics",
-  "source": "The Hill",
-  "title": "Trump calls the Fed the ‘Biggest Problem'",
-  "excerpt": "President Trump, on Wednesday, blamed the Federal Reserve and its “ridiculous” interest rates for the country’s debt and rising costs. “The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes!” the president…",
-  "link": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
-  "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350007947783-e1797631563266.jpg?w=900",
-  "date": "2026-12-24T02:56:22.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 4,
-  "cluster": "bb695087adab"
- },
- {
-  "id": "db7c3398e6d7",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "New Atlas",
-  "title": "Noodles inspired by tapeworms could help shrink medical implants",
-  "excerpt": "Finding a battery in your bowl of ramen would usually be a concern. In the future, it might be just what the doctor ordered, thanks to researchers in China who have developed an edible noodle that can power medical devices from the digestive tract.…",
-  "link": "https://newatlas.com/medical-devices/noodles-tapeworms-shrink-medical-implants/",
-  "image": "https://assets.newatlas.com/dims4/default/8efec30/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fc7%2F39%2Fd750ec4847c088b02901675f8b98%2Fpower-noodle.jpg",
-  "date": "2026-12-24T02:53:52.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "db7c3398e6d7"
- },
- {
   "id": "2f18908acd45",
   "lang": "en",
   "cat": "crypto",
@@ -9979,105 +10075,9 @@
   "date": "2026-12-24T02:53:07.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 3,
-  "score": 8.5,
+  "coverage": 1,
+  "score": 2.5,
   "cluster": "2f18908acd45"
- },
- {
-  "id": "cdd5a5b87a04",
-  "lang": "en",
-  "cat": "markets",
-  "source": "MarketWatch",
-  "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-  "excerpt": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
-  "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-  "image": "https://images.mktw.net/im-79369983",
-  "date": "2026-12-24T02:52:00.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 5.5,
-  "cluster": "cdd5a5b87a04"
- },
- {
-  "id": "c476f0bb1a18",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Yanko Design",
-  "title": "“Vibe Hardware” is here, and it can design an entire product for you, down to the circuit board",
-  "excerpt": "“Vibe Hardware” is here, and it can design an entire product for you, down to the circuit board I believe everyone has at least one million-dollar idea in their lifetime. I’m pretty sure I’ve had four or five, mostly in the shower. The...",
-  "link": "https://www.yankodesign.com/2026/12/23/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/?utm_source=rss&utm_medium=rss&utm_campaign=vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board",
-  "image": "https://www.yankodesign.com/images/design_news/2026/12/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/SpeedUp.jpg",
-  "date": "2026-12-24T02:45:33.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 4,
-  "cluster": "c476f0bb1a18"
- },
- {
-  "id": "74594ce6e603",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "Can West Africa stay economically united after the Sahel split?",
-  "excerpt": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AP25357451476873-1766555210.jpg?resize=1200%2C675",
-  "date": "2026-12-24T02:33:44.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "74594ce6e603"
- },
- {
-  "id": "1d3bb15e78b2",
-  "lang": "en",
-  "cat": "world",
-  "source": "The New York Times",
-  "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-  "excerpt": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
-  "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-  "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
-  "date": "2026-12-24T02:24:32.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-23T11:23:19.847Z",
-  "coverage": 3,
-  "score": 8.5,
-  "cluster": "2cf8c47cee3e"
- },
- {
-  "id": "176409b2987d",
-  "lang": "en",
-  "cat": "gadgets",
-  "source": "Interesting Engineering",
-  "title": "Chinese team turns old solar cells into a rich silver source with over 95% recovery",
-  "excerpt": "Chinese researchers have developed an acid-free recycling method that recovers more than 95 percent of...",
-  "link": "https://interestingengineering.com/energy/chinese-team-recover-silver-old-solar-cells",
-  "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Damaged-solar-cell-by-hurricane.jpg",
-  "date": "2026-12-24T02:24:12.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 1,
-  "cluster": "176409b2987d"
- },
- {
-  "id": "f62a298a3cdb",
-  "lang": "en",
-  "cat": "world",
-  "source": "Al Jazeera",
-  "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-  "excerpt": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440",
-  "date": "2026-12-24T02:10:17.000Z",
-  "noDate": false,
-  "firstSeen": "2026-12-24T08:43:36.440Z",
-  "coverage": 5,
-  "score": 14.5,
-  "cluster": "f62a298a3cdb"
  },
  {
   "id": "8065dece99e3",
@@ -10107,9 +10107,9 @@
   "date": "2026-12-24T01:28:26.000Z",
   "noDate": false,
   "firstSeen": "2026-12-24T08:43:36.439Z",
-  "coverage": 1,
-  "score": 4,
-  "cluster": "bca74cce751e"
+  "coverage": 4,
+  "score": 13,
+  "cluster": "fe22329a900c"
  },
  {
   "id": "57ccf0350b10",
@@ -10589,7 +10589,7 @@
   "firstSeen": "2026-12-23T11:23:19.846Z",
   "coverage": 2,
   "score": 4,
-  "cluster": "45a453f6bd78"
+  "cluster": "1e9e47fb6b07"
  },
  {
   "id": "410a1e14b1d5",
