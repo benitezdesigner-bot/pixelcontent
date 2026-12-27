@@ -15,7 +15,7 @@
   "key": "^DJI",
   "label": "Dow Jones",
   "price": 50539.15,
-  "change": 0.864
+  "change": 0.863
  },
  {
   "key": "^MXX",
@@ -44,8 +44,8 @@
  {
   "key": "MXN=X",
   "label": "USD/MXN",
-  "price": 19.85,
-  "change": 0.1716
+  "price": 19.848,
+  "change": 0.1615
  },
  {
   "key": "^TNX",
@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 49766,
-  "change": 1.0137172137787482
+  "price": 50158,
+  "change": 1.1269300278453878
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1591.77,
-  "change": 1.0263987955682252
+  "price": 1605.7,
+  "change": 1.5644515459991866
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 60.44,
-  "change": 0.6981688474792125
+  "price": 61.03,
+  "change": 1.1702366713811867
  }
 ]
