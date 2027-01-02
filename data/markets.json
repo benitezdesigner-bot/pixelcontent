@@ -27,19 +27,19 @@
   "key": "GC=F",
   "label": "Gold / Oro",
   "price": 3588.9,
-  "change": 1.565
+  "change": -0.3941050761843918
  },
  {
   "key": "CL=F",
   "label": "WTI Oil",
   "price": 80.64,
-  "change": 5.605
+  "change": 0.938790837401427
  },
  {
   "key": "EURUSD=X",
   "label": "EUR/USD",
-  "price": 1.0552,
-  "change": 0.1161
+  "price": 1.0544,
+  "change": 0.0422
  },
  {
   "key": "MXN=X",
@@ -56,19 +56,19 @@
  {
   "key": "bitcoin",
   "label": "BTC",
-  "price": 48358,
-  "change": -1.727237886132545
+  "price": 47255,
+  "change": -4.021957207803453
  },
  {
   "key": "ethereum",
   "label": "ETH",
-  "price": 1585.27,
-  "change": -0.11801584168280585
+  "price": 1545.63,
+  "change": -2.8358452352329975
  },
  {
   "key": "solana",
   "label": "SOL",
-  "price": 59.78,
-  "change": 0.35011391982622836
+  "price": 58.08,
+  "change": -3.103547456350585
  }
 ]
